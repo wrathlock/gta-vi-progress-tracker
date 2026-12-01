@@ -470,5 +470,13 @@
     "errors": 3,
     "github_event_records": 607,
     "repository_sample_count": 44
+  },
+  {
+    "collected_at_utc": "2026-12-01T16:14:12Z",
+    "successful_sources": 53,
+    "failed_sources": 3,
+    "errors": 3,
+    "github_event_records": 599,
+    "repository_sample_count": 43
   }
 ]
