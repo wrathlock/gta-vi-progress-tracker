@@ -30,6 +30,16 @@
     "first_seen_utc": "2026-11-28T11:56:29Z"
   },
   {
+    "id": "headline:7225b0180d32f8561ecf3c5b7ab2052e677d96d7b6904d1f6e7648090d82f638",
+    "date": "2026-11-27T11:51:13+00:00",
+    "category": "Rumors",
+    "title": "Despite Take-Two Takedown, Vibecoding Teen Behind Nuked GTA 6 PC Port Project 'Leonida' Vows to Continue - IGN",
+    "note": "Indexed headline; article and underlying claim not independently reviewed.",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcVRlQWx4cm1MMVNYeWxsMXV6QnJIdy1UR1ZlQ1c4ekpUVFQ1LTBOb05LR2tSUEp1ZktOS2xqdFFxaHVYU1lOcVVzMGxvZ0Zycll4cTNGT1Y3SjlFclUtSnNaZkRLQW5ZTkU0Z0l4bThlWEFKNTAxTTRZc2t6YnlsaE9FTjRMWENtZ0d4d21IOWYybFQ4WXpEd1lvWFYxckNCVUpMdHhtQlNnMjA4OTcwQlVIQ3Q5X0dETE9nQU90SElLNTZrN1ZST1Jn?oc=5",
+    "status": "Unverified reporting",
+    "first_seen_utc": "2026-12-02T13:57:34Z"
+  },
+  {
     "id": "milestone:victory-nvidia:world",
     "date": "2026-11-27",
     "category": "Development",
@@ -148,6 +158,16 @@
     "url": "https://portwatch-vi.xyz/",
     "status": "Reported milestone",
     "first_seen_utc": "2026-11-26T19:06:49Z"
+  },
+  {
+    "id": "headline:4e27120fb43a1b096171cbbb109b635d44a3337c545cf9c34d2012eac074ff61",
+    "date": "2026-11-25T15:21:28+00:00",
+    "category": "Rumors",
+    "title": "GTA 6 PC Recompile Market Hits 60% on Manifold as Take-Two Kills Leonida - shattered.io",
+    "note": "Indexed headline; article and underlying claim not independently reviewed.",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ3pCelBVb19ock04cnRTQWhrZ0VrUDFJeHJ2Mkh5VjgtZ0pONGlYNTd4a0FhbkpqcU9Za1FyRzJ3akxZdlRvU2ZyUXVEM0FwR1lYRE5KVEZ6Y0paTzBqYVZJckRlSjIyamFnMHJEN1d2bTdBTHpNWGNCdWRfUG4ybC0wcFpnZw?oc=5",
+    "status": "Unverified reporting",
+    "first_seen_utc": "2026-12-02T13:57:34Z"
   },
   {
     "id": "assessment:executable-release:corroborated",
