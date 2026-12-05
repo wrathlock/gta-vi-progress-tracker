@@ -1,8 +1,8 @@
 {
   "schema_version": "2.9-live-1",
   "status": "partial_collection",
-  "last_attempt_utc": "2026-12-05T09:11:38Z",
-  "last_successful_scan_utc": "2026-12-05T09:11:38Z",
+  "last_attempt_utc": "2026-12-05T18:07:53Z",
+  "last_successful_scan_utc": "2026-12-05T18:07:53Z",
   "last_complete_21_source_content_scan_utc": null,
   "last_substantive_content_scan_utc": null,
   "original_sources": 44,
@@ -17,12 +17,12 @@
   "last_error_count": 4,
   "collector_scope": "GitHub repository metadata, recent public commits/releases/issues/PRs, and HTTP reachability for non-GitHub sources. Automated GitHub README screening only, not full website content review. No executable downloads or independent technical test reproduction. Reddit RSS post headlines and indexed news headlines are collected as unverified rumors; no Reddit comments or direct X feed are collected.",
   "exe_watch": {
-    "checked_at_utc": "2026-12-05T09:11:38Z",
+    "checked_at_utc": "2026-12-05T18:07:53Z",
     "sources": [
       {
         "source": "Cyberleek archive search",
         "url": "https://wayfinder.ar.io/?q=Cyberleek",
-        "checked_at_utc": "2026-12-05T09:11:38Z",
+        "checked_at_utc": "2026-12-05T18:07:53Z",
         "status": "screened",
         "content_changed": false,
         "announcement_detected": false,
@@ -35,7 +35,7 @@
       {
         "source": "Cyberleek.cloud editorial",
         "url": "https://cyberleek.cloud/",
-        "checked_at_utc": "2026-12-05T09:11:38Z",
+        "checked_at_utc": "2026-12-05T18:07:53Z",
         "status": "screened",
         "content_changed": false,
         "announcement_detected": false,
@@ -48,7 +48,7 @@
       {
         "source": "VideoCardz · November 23",
         "url": "https://videocardz.com/newz/gta-vi-xbox-executable-released-pc-recompilation-projects-can-now-begin-testing",
-        "checked_at_utc": "2026-12-05T09:11:38Z",
+        "checked_at_utc": "2026-12-05T18:07:53Z",
         "status": "screened",
         "content_changed": false,
         "announcement_detected": true,
@@ -57,7 +57,7 @@
       {
         "source": "DSOGaming · November 23",
         "url": "https://www.dsogaming.com/news/cyberleek-just-leaked-gta-6-xbox-series-x-build-executable/",
-        "checked_at_utc": "2026-12-05T09:11:38Z",
+        "checked_at_utc": "2026-12-05T18:07:53Z",
         "status": "unavailable",
         "content_changed": false,
         "announcement_detected": false,
@@ -67,7 +67,7 @@
       {
         "source": "KeenGamer · November 23",
         "url": "https://www.keengamer.com/articles/news/gta-6-leaker-cyberleek-releases-xbox-executable-file-completing-alleged-leak/",
-        "checked_at_utc": "2026-12-05T09:11:38Z",
+        "checked_at_utc": "2026-12-05T18:07:53Z",
         "status": "unavailable",
         "content_changed": false,
         "announcement_detected": false,
@@ -98,7 +98,7 @@
     "verification_note": "November 23 release announcement independently reported by multiple outlets. Claimed executable identity and execution remain unverified. No binary downloads or execution tests."
   },
   "rumors": {
-    "checked_at_utc": "2026-12-05T09:11:38Z",
+    "checked_at_utc": "2026-12-05T18:07:53Z",
     "method": "Public indexed news RSS including Reddit discussions; no social APIs",
     "sources": [
       {
@@ -226,39 +226,21 @@
         "first_seen_utc": "2026-12-03T16:40:29Z",
         "classification": "Unverified community discussion / third-party reporting",
         "verification": "Not independently verified"
-      },
-      {
-        "title": "Microsoft-Owned GitHub Deletes GTA 6 PC Porting Post About AnyPS5 - Game News Plus",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV1NOdzAxMlFWTWNCSE1rUTh5YkVBUlU2eHNhbU4xRFRDS3NjTG02Mm9yMjBIT0EwY2xGSXZjNWg5RER3MUtyS0QyVG92aXA1cTlZU0NaR2htZzV6Nk5hcElKTkVfMC15cnNmVzJ0c2xqV1h5WWZ4cERsNlIyWUtFUVRsTUJrUGkxQVlfQk95ZWpXMFdTZ0tNcnJpbTd0UDdya0IxVQ?oc=5",
-        "source": "X-mentioned reporting · indexed",
-        "published": "Sat, 28 Nov 2026 15:18:42 GMT",
-        "first_seen_utc": "2026-11-29T01:22:44Z",
-        "classification": "Unverified community discussion / third-party reporting",
-        "verification": "Not independently verified"
-      },
-      {
-        "title": "Cyberleek GTA 6 Xbox Build: 209 GB, Executable Reported - shattered.io",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNjc1MWVCd1AtNlA0SElYOGl5dm9VSUVQWnM3M1I5TDVBNFVTVDViOTAwSHhxVVpXSFh3aXJnYUx2cGpFWnh4LXk2ZTRJWnJOUVFSeTk3aXhITlNjT0xSbjVpazlKakNfTnN6T0dReXhZRkI1QXRfSGVLdy1oWlVfOUxGSQ?oc=5",
-        "source": "GTA VI · recent reporting",
-        "published": "Sat, 28 Nov 2026 11:59:27 GMT",
-        "first_seen_utc": "2026-11-30T23:27:23Z",
-        "classification": "Unverified community discussion / third-party reporting",
-        "verification": "Not independently verified"
       }
     ],
     "note": "PC execution, executable-release, repack and emulator-project headlines only; gameplay spoilers excluded. FitGirl results are Google-indexed leads, not authenticated site publication or proof of playability. Newest publication first. Reddit items are indexed mentions, not direct Reddit API results. X mentions are third-party reports, not authenticated X posts. Indexing may be incomplete or delayed."
   },
   "ps5_progress": {
-    "checked_at_utc": "2026-12-05T09:11:38Z",
+    "checked_at_utc": "2026-12-05T18:07:53Z",
     "metrics": {
       "functions": {
         "values": [
           48.14,
-          19188,
+          19189,
           39858
         ],
         "source": "https://boykopovar.github.io/AnyPS5/progress.html",
-        "checked_at_utc": "2026-12-05T09:11:38Z"
+        "checked_at_utc": "2026-12-05T18:07:53Z"
       },
       "gfx1013": {
         "values": [
@@ -267,7 +249,7 @@
           1560
         ],
         "source": "https://boykopovar.github.io/AnyPS5/progress.html",
-        "checked_at_utc": "2026-12-05T09:11:38Z"
+        "checked_at_utc": "2026-12-05T18:07:53Z"
       },
       "rdna2": {
         "values": [
@@ -276,14 +258,14 @@
           1460
         ],
         "source": "https://boykopovar.github.io/AnyPS5/progress.html",
-        "checked_at_utc": "2026-12-05T09:11:38Z"
+        "checked_at_utc": "2026-12-05T18:07:53Z"
       },
       "unsupported": {
         "values": [
           129
         ],
         "source": "https://boykopovar.github.io/AnyPS5/progress.html",
-        "checked_at_utc": "2026-12-05T09:11:38Z"
+        "checked_at_utc": "2026-12-05T18:07:53Z"
       },
       "sampled_formats": {
         "values": [
@@ -292,7 +274,7 @@
           159
         ],
         "source": "https://boykopovar.github.io/AnyPS5/progress.html",
-        "checked_at_utc": "2026-12-05T09:11:38Z"
+        "checked_at_utc": "2026-12-05T18:07:53Z"
       },
       "typed_formats": {
         "values": [
@@ -301,7 +283,7 @@
           159
         ],
         "source": "https://boykopovar.github.io/AnyPS5/progress.html",
-        "checked_at_utc": "2026-12-05T09:11:38Z"
+        "checked_at_utc": "2026-12-05T18:07:53Z"
       },
       "vulkan_formats": {
         "values": [
@@ -310,7 +292,7 @@
           159
         ],
         "source": "https://boykopovar.github.io/AnyPS5/progress.html",
-        "checked_at_utc": "2026-12-05T09:11:38Z"
+        "checked_at_utc": "2026-12-05T18:07:53Z"
       },
       "shaders": {
         "values": [
@@ -319,7 +301,7 @@
           1166
         ],
         "source": "https://anyps5.blog/progress/",
-        "checked_at_utc": "2026-12-05T09:11:38Z"
+        "checked_at_utc": "2026-12-05T18:07:53Z"
       },
       "kyty_ingame": {
         "values": [
@@ -327,7 +309,7 @@
           518
         ],
         "source": "https://alan-r-henry.github.io/gta6-pc-tracker/",
-        "checked_at_utc": "2026-12-05T09:11:38Z"
+        "checked_at_utc": "2026-12-05T18:07:53Z"
       },
       "sharp_playable": {
         "values": [
@@ -335,7 +317,7 @@
           122
         ],
         "source": "https://alan-r-henry.github.io/gta6-pc-tracker/",
-        "checked_at_utc": "2026-12-05T09:11:38Z"
+        "checked_at_utc": "2026-12-05T18:07:53Z"
       }
     },
     "sources": [
@@ -413,8 +395,8 @@
   },
   "portwatch": {
     "status": "available",
-    "checked_at_utc": "2026-12-05T09:11:38Z",
-    "updated": "2026-12-05T07:28:44.415Z",
+    "checked_at_utc": "2026-12-05T18:07:53Z",
+    "updated": "2026-12-05T15:58:15.440Z",
     "source": "https://portwatch-vi.xyz/",
     "efforts": [
       {
@@ -443,9 +425,9 @@
         "verification": "self-reported",
         "assessedAt": "2026-11-23",
         "stats": {
-          "stars": 1836,
+          "stars": 1835,
           "forks": 117,
-          "openIssues": 57,
+          "openIssues": 58,
           "createdAt": "2026-11-21T08:08:39Z",
           "pushedAt": "2026-11-25T13:47:56Z",
           "commits7d": 0,
@@ -623,7 +605,7 @@
           "openIssues": 13,
           "createdAt": "2026-11-20T00:25:27Z",
           "pushedAt": "2026-12-04T08:43:16Z",
-          "commits7d": 33,
+          "commits7d": 29,
           "archived": false,
           "missing": false
         },
@@ -664,7 +646,7 @@
         "assessedAt": "2026-11-21",
         "stats": {
           "stars": 96,
-          "forks": 14,
+          "forks": 15,
           "openIssues": 2,
           "createdAt": "2026-11-19T20:32:01Z",
           "pushedAt": "2026-11-27T22:38:24Z",
@@ -745,7 +727,7 @@
         "verification": "self-reported",
         "assessedAt": "2026-11-24",
         "stats": {
-          "stars": 56,
+          "stars": 57,
           "forks": 5,
           "openIssues": 3,
           "createdAt": "2026-11-21T16:49:38Z",
@@ -879,10 +861,10 @@
         "stats": {
           "stars": 6,
           "forks": 1,
-          "openIssues": 3,
+          "openIssues": 1,
           "createdAt": "2026-11-22T14:40:55Z",
-          "pushedAt": "2026-12-04T17:09:23Z",
-          "commits7d": 23,
+          "pushedAt": "2026-12-05T15:45:03Z",
+          "commits7d": 48,
           "archived": false,
           "missing": false
         },
@@ -1155,7 +1137,7 @@
     "note": "External editorial assessments, not independently verified gameplay."
   },
   "project_discovery": {
-    "checked_at_utc": "2026-12-05T09:11:38Z",
+    "checked_at_utc": "2026-12-05T18:07:53Z",
     "source": "PortWatch VI",
     "new_candidates": [
       {
@@ -1179,7 +1161,7 @@
     ]
   },
   "project_exe_usage": {
-    "checked_at_utc": "2026-12-05T09:11:38Z",
+    "checked_at_utc": "2026-12-05T18:07:53Z",
     "method": "automated contextual screening of public GitHub README and recent commit/release/issue/PR titles; no binary downloads or code execution",
     "monitored_projects": [
       "Leonida",
@@ -1226,7 +1208,7 @@
         "evidence_level": "mention",
         "source_type": "README",
         "published_at_utc": "2026-12-05T08:16:35Z",
-        "checked_at_utc": "2026-12-05T09:11:38Z",
+        "checked_at_utc": "2026-12-05T18:07:53Z",
         "independently_authenticated": false,
         "execution_independently_reproduced": false
       },
@@ -1238,7 +1220,7 @@
         "evidence_level": "mention",
         "source_type": "README",
         "published_at_utc": "2026-11-26T22:55:43Z",
-        "checked_at_utc": "2026-12-05T09:11:38Z",
+        "checked_at_utc": "2026-12-05T18:07:53Z",
         "independently_authenticated": false,
         "execution_independently_reproduced": false
       },
@@ -1250,7 +1232,7 @@
         "evidence_level": "mention",
         "source_type": "README",
         "published_at_utc": "2026-11-26T22:55:43Z",
-        "checked_at_utc": "2026-12-05T09:11:38Z",
+        "checked_at_utc": "2026-12-05T18:07:53Z",
         "independently_authenticated": false,
         "execution_independently_reproduced": false
       },
@@ -1262,7 +1244,7 @@
         "evidence_level": "integration_claim",
         "source_type": "README",
         "published_at_utc": "2026-11-24T01:09:59Z",
-        "checked_at_utc": "2026-12-05T09:11:38Z",
+        "checked_at_utc": "2026-12-05T18:07:53Z",
         "independently_authenticated": false,
         "execution_independently_reproduced": false
       },
@@ -1274,7 +1256,7 @@
         "evidence_level": "mention",
         "source_type": "public_PR",
         "published_at_utc": "2026-11-23T14:21:05Z",
-        "checked_at_utc": "2026-12-05T09:11:38Z",
+        "checked_at_utc": "2026-12-05T18:07:53Z",
         "independently_authenticated": false,
         "execution_independently_reproduced": false
       },
@@ -1286,7 +1268,7 @@
         "evidence_level": "mention",
         "source_type": "public_PR",
         "published_at_utc": "2026-11-23T14:21:05Z",
-        "checked_at_utc": "2026-12-05T09:11:38Z",
+        "checked_at_utc": "2026-12-05T18:07:53Z",
         "independently_authenticated": false,
         "execution_independently_reproduced": false
       },
@@ -1298,7 +1280,7 @@
         "evidence_level": "acknowledgment",
         "source_type": "README",
         "published_at_utc": "2026-11-22T15:58:08Z",
-        "checked_at_utc": "2026-12-05T09:11:38Z",
+        "checked_at_utc": "2026-12-05T18:07:53Z",
         "independently_authenticated": false,
         "execution_independently_reproduced": false
       }
@@ -1308,9 +1290,45 @@
     "note": "Contextual matches are leads only. Source code diffs, logs, binary provenance and independent reproduction are not checked."
   },
   "developer_notes": {
-    "checked_at_utc": "2026-12-05T09:11:38Z",
+    "checked_at_utc": "2026-12-05T18:07:53Z",
     "scope": "Recent public repository releases and issue/PR descriptions by OWNER, MEMBER or COLLABORATOR; not all contributors or discussion replies",
     "items": [
+      {
+        "project": "SharpEmu",
+        "kind": "pull_request",
+        "author": "foufouadi",
+        "author_association": "COLLABORATOR",
+        "date": "2026-12-05T14:51:26Z",
+        "title": "Fix/undertale audio",
+        "note": "## Undertale (CUSA08801) has no sound\n\nWhen a game's libc.prx doesn't pass the LLE allocator check, malloc and friends are served by the HLE libc, and that heap came from Marshal.AllocHGlobal. That's host memory outside the guest memory map. Guest code can use those pointers fine, but any HLE function that goes through ctx.Memory rejects them.\n\nIn Undertale this broke the audio in two places. scePthreadCreate couldn't store the thread handle in a malloc'd struct and returned MEMORY_FAULT, so the ogg thread never started (the game logs \"Error -2147352319 creating ogg thread\"). Once that was fixed, sceAudioOutOutputs rejected the malloc'd sampl",
+        "url": "https://github.com/sharpemu/sharpemu/pull/1217",
+        "attribution": "Public repository-associated author",
+        "verification": "Developer statement, not independently verified technical result"
+      },
+      {
+        "project": "Xbgtasix",
+        "kind": "issue",
+        "author": "ljm-233",
+        "author_association": "OWNER",
+        "date": "2026-12-05T14:06:47Z",
+        "title": "Establish a repeatable runtime benchmark",
+        "note": "## 问题\n实机运行记录中出现过约 8、28、42 FPS 等不同结果，目前原因不明，不能确定其中任何一个是可靠基准。\n\n## 建议\n在相同游戏、配置、运行时长和宿主环境下重复运行，并统一记录：\n- Present 次数、间隔和有效运行时长\n- ExecuteCommandLists 次数与 FPS\n- RECTLIST 丢弃数、访问违规和异常数\n- GPU/内存信息及退出原因\n- Wine、vkd3d、驱动和构建版本\n\n## 验收标准\n- 有可复现的基准命令和环境记录\n- 多次运行结果及波动范围可比较\n- 明确区分超时退出、崩溃和有效完成",
+        "url": "https://github.com/ljm-233/Xbgtasix/issues/2",
+        "attribution": "Public repository-associated author",
+        "verification": "Developer statement, not independently verified technical result"
+      },
+      {
+        "project": "Xbgtasix",
+        "kind": "issue",
+        "author": "ljm-233",
+        "author_association": "OWNER",
+        "date": "2026-12-05T12:41:55Z",
+        "title": "Clarify CI gates and known-failing tests",
+        "note": "## 问题\nREADME 列出 t43、t44、t47 等已知失败或暂未完成的测试。需要确保 CI 状态能清楚区分真实通过、环境跳过和已知失败，避免误报为全绿。\n\n## 建议\n- 为每个测试标记支持的环境及预期结果\n- CI 汇总明确区分 PASS、FAIL、SKIP 和已知失败\n- 保留“退出码为 0 不等于测试通过”的断言证据门槛\n- 对近期新增的 ABI、内存、音频和像素回归测试设置稳定门槛\n\n## 验收标准\n- CI 摘要能准确显示每项测试的状态和原因\n- 缺少断言证据时不会判为通过\n- 已知失败有明确追踪方式，修复后能恢复为正常门槛",
+        "url": "https://github.com/ljm-233/Xbgtasix/issues/3",
+        "attribution": "Public repository-associated author",
+        "verification": "Developer statement, not independently verified technical result"
+      },
       {
         "project": "SharpEmu",
         "kind": "release",
@@ -1321,30 +1339,6 @@
         "note": "Automated SharpEmu v0.0.9-violet build for commit [`d191aad`](https://github.com/sharpemu/sharpemu/commit/d191aad7a3b2263869b6344c7ec67f20fb68d9d8).\n\n## Changes since v0.0.8-release.2\n\n- [HLE] Cap the gen0 GC budget to shorten collection pauses ([`7a25bbea`](https://github.com/sharpemu/sharpemu/commit/7a25bbea349cfd57c2cbfe3c5bf0932ee38bc795))\n- [VideoOut] Reuse slice request collections across segments ([`dcd58489`](https://github.com/sharpemu/sharpemu/commit/dcd584896d8a4e71218a1dce56642a4836939939))\n- [readme] added code mirrors ([`24bad26e`](https://github.com/sharpemu/sharpemu/commit/24bad26ef3b71ca4e4fab41c8a668b4f5181ea6b))\n- [Demo] Bu",
         "url": "https://github.com/sharpemu/sharpemu/releases/tag/v0.0.9-violet",
         "attribution": "Published repository release",
-        "verification": "Developer statement, not independently verified technical result"
-      },
-      {
-        "project": "Xbgtasix",
-        "kind": "issue",
-        "author": "ljm-233",
-        "author_association": "OWNER",
-        "date": "2026-12-04T17:34:45Z",
-        "title": "Clarify CI gates and known-failing tests",
-        "note": "## 问题\nREADME 列出 t43、t44、t47 等已知失败或暂未完成的测试。需要确保 CI 状态能清楚区分真实通过、环境跳过和已知失败，避免误报为全绿。\n\n## 建议\n- 为每个测试标记支持的环境及预期结果\n- CI 汇总明确区分 PASS、FAIL、SKIP 和已知失败\n- 保留“退出码为 0 不等于测试通过”的断言证据门槛\n- 对近期新增的 ABI、内存、音频和像素回归测试设置稳定门槛\n\n## 验收标准\n- CI 摘要能准确显示每项测试的状态和原因\n- 缺少断言证据时不会判为通过\n- 已知失败有明确追踪方式，修复后能恢复为正常门槛",
-        "url": "https://github.com/ljm-233/Xbgtasix/issues/3",
-        "attribution": "Public repository-associated author",
-        "verification": "Developer statement, not independently verified technical result"
-      },
-      {
-        "project": "Xbgtasix",
-        "kind": "issue",
-        "author": "ljm-233",
-        "author_association": "OWNER",
-        "date": "2026-12-04T17:34:31Z",
-        "title": "Establish a repeatable runtime benchmark",
-        "note": "## 问题\n实机运行记录中出现过约 8、28、42 FPS 等不同结果，目前原因不明，不能确定其中任何一个是可靠基准。\n\n## 建议\n在相同游戏、配置、运行时长和宿主环境下重复运行，并统一记录：\n- Present 次数、间隔和有效运行时长\n- ExecuteCommandLists 次数与 FPS\n- RECTLIST 丢弃数、访问违规和异常数\n- GPU/内存信息及退出原因\n- Wine、vkd3d、驱动和构建版本\n\n## 验收标准\n- 有可复现的基准命令和环境记录\n- 多次运行结果及波动范围可比较\n- 明确区分超时退出、崩溃和有效完成",
-        "url": "https://github.com/ljm-233/Xbgtasix/issues/2",
-        "attribution": "Public repository-associated author",
         "verification": "Developer statement, not independently verified technical result"
       },
       {
@@ -1428,18 +1422,6 @@
         "title": "Fix/death stranding hrtimer",
         "note": "# Death Stranding: reach gameplay with full rendering\n\n## Before\n\nDeath Stranding did not get past the main menu. Loading a save crashed on the first gameplay frame. The crash also happened about a minute after boot, because the shader prewarm replays the same shader at start-up.\n\n## Fixes\n\n- **Gathers with the sampler-adjust bit.** The game uses gather instructions that the decoder did not know, which was fatal on the first gameplay frame. They are now decoded. This is the fix that makes the game playable.\n- **Short HR timers.** Each short high-resolution timer kept a thread-pool worker spinning, until they starved the pool. They now all run",
         "url": "https://github.com/sharpemu/sharpemu/pull/1211",
-        "attribution": "Public repository-associated author",
-        "verification": "Developer statement, not independently verified technical result"
-      },
-      {
-        "project": "SharpEmu",
-        "kind": "pull_request",
-        "author": "Im-Usif",
-        "author_association": "COLLABORATOR",
-        "date": "2026-12-04T13:12:33Z",
-        "title": "[HLE/GPU/Shader] GPU memory coverage, metadata clears, shader and kernel fixes",
-        "note": "## Changes\n\n- Fewer stalls while games stream data or load.\n- Streamed textures no longer show as grey or stale.\n- Fast-cleared render targets and depth buffers keep their clears.\n- Draw and dispatch arguments written by the GPU are read after the GPU writes them.\n- Shaders with large texture tables (ray tracing, materials) render correctly.\n- Cutscenes, timers and audio stay in step when a frame runs slow or a shader compiles, and timed waits (event queues,\n  condition variables, sleeps, timers) follow the held guest clock.\n- Shader translation fixes for ray intersection, wave64 ballots, precise transcendentals, register spills, loop guards\n",
-        "url": "https://github.com/sharpemu/sharpemu/pull/1210",
         "attribution": "Public repository-associated author",
         "verification": "Developer statement, not independently verified technical result"
       },
@@ -2469,7 +2451,7 @@
     {
       "name": "Cyberleek",
       "url": "https://wayfinder.ar.io/?q=Cyberleek",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "reachability_only",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -2483,7 +2465,7 @@
     {
       "name": "Cyberleek.cloud Incident Desk",
       "url": "https://cyberleek.cloud/",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "reachability_only",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -2497,7 +2479,7 @@
     {
       "name": "XCL",
       "url": "https://github.com/ivall/xcl",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -2510,7 +2492,7 @@
     {
       "name": "ScarlettX",
       "url": "https://github.com/Freminet/ScarlettX",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -2532,14 +2514,14 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "Xbox Emulator / TomBox",
       "url": "https://github.com/drycheetah84/TomBox",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -2561,14 +2543,14 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "GTAForums",
       "url": "https://gtaforums.com/",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "reachability_only",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -2582,7 +2564,7 @@
     {
       "name": "CS.RIN.RU",
       "url": "https://cs.rin.ru/forum/",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "direct_reachability_plus_google_indexed_discovery",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -2593,7 +2575,7 @@
       "indexed_discovery": {
         "provider": "Google News RSS indexed search",
         "feed_url": "https://news.google.com/rss/search?q=site%3Acs.rin.ru/forum/%20%28%22GTA%20VI%22%20OR%20%22GTA%206%22%20OR%20%22Cyberleek%22%20OR%20%22GTA6%22%29%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
-        "checked_at_utc": "2026-12-05T09:11:38Z",
+        "checked_at_utc": "2026-12-05T18:07:53Z",
         "status": "available",
         "result_count": 0,
         "items": [],
@@ -2607,7 +2589,7 @@
     {
       "name": "Video Games Chronicle",
       "url": "https://www.videogameschronicle.com/",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "reachability_only",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -2621,7 +2603,7 @@
     {
       "name": "VideoCardz",
       "url": "https://videocardz.com/",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "reachability_only",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -2635,7 +2617,7 @@
     {
       "name": "Digital Foundry",
       "url": "https://www.digitalfoundry.net/",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "reachability_only",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -2649,7 +2631,7 @@
     {
       "name": "GTA VI Dump & PC-Port Tracker",
       "url": "https://github.com/pagiii/gta6-tracker",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -2676,14 +2658,14 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "GTA VI Reverse Engineering Index",
       "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -2691,7 +2673,7 @@
       "last_public_activity_utc": "2026-12-05T08:16:35Z",
       "error": null,
       "default_branch": "main",
-      "github_stars": 1054,
+      "github_stars": 1057,
       "content_screening": {
         "status": "screened",
         "document": "README",
@@ -2710,14 +2692,14 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "GTA 6 PC Tracker",
       "url": "https://github.com/alan-r-henry/gta6-pc-tracker",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -2739,14 +2721,14 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "FollowTheLeek",
       "url": "https://github.com/deepwoodssec/FollowTheLeek",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -2766,22 +2748,22 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "AnyPS5",
       "url": "https://github.com/boykopovar/AnyPS5",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
       "status": "ok",
-      "last_public_activity_utc": "2026-12-05T09:11:55Z",
+      "last_public_activity_utc": "2026-12-05T18:05:49Z",
       "error": null,
       "default_branch": "main",
-      "github_stars": 63746,
+      "github_stars": 63754,
       "content_screening": {
         "status": "screened",
         "document": "README",
@@ -2796,14 +2778,14 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "KytyPS5",
       "url": "https://github.com/KytyPS5/KytyPS5",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -2811,7 +2793,7 @@
       "last_public_activity_utc": "2026-12-04T01:23:55Z",
       "error": null,
       "default_branch": "main",
-      "github_stars": 13061,
+      "github_stars": 13066,
       "content_screening": {
         "status": "screened",
         "document": "README",
@@ -2828,19 +2810,19 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "SharpEmu",
       "url": "https://github.com/sharpemu/sharpemu",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
       "status": "ok",
-      "last_public_activity_utc": "2026-12-05T01:41:28Z",
+      "last_public_activity_utc": "2026-12-05T14:51:25Z",
       "error": null,
       "default_branch": "main",
       "github_stars": 6747,
@@ -2857,14 +2839,14 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "xbox-emulator",
       "url": "https://github.com/omonkeyz/xbox-emulator",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -2872,7 +2854,7 @@
       "last_public_activity_utc": "2026-11-25T13:47:56Z",
       "error": null,
       "default_branch": "main",
-      "github_stars": 1836,
+      "github_stars": 1834,
       "content_screening": {
         "status": "screened",
         "document": "README",
@@ -2886,14 +2868,14 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "scarlett-layer",
       "url": "https://github.com/jadeowaowa/scarlett-layer",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -2914,14 +2896,14 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "XValkyrie",
       "url": "https://github.com/sammwyy/xvalkyrie",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -2943,14 +2925,14 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "GTAVI-Recomp",
       "url": "https://github.com/JamesCicada/GTAVI-Recomp",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -2975,14 +2957,14 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "SCARAB",
       "url": "https://github.com/p-portela/SCARAB",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -3003,14 +2985,14 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "PercyScarlett",
       "url": "https://github.com/rpatty-dev/PercyScarlett",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -3018,7 +3000,7 @@
       "last_public_activity_utc": "2026-11-29T15:28:54Z",
       "error": null,
       "default_branch": "main",
-      "github_stars": 56,
+      "github_stars": 57,
       "content_screening": {
         "status": "screened",
         "document": "README",
@@ -3030,14 +3012,14 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "Scarlett Windows Compat",
       "url": "https://github.com/ProhorovIlja/Scarlett-Windows-Compat",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -3057,14 +3039,14 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "DedSec",
       "url": "https://github.com/Hylanderry/DedSec",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -3086,41 +3068,41 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "Xbgtasix",
       "url": "https://github.com/ljm-233/Xbgtasix",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
       "status": "ok",
-      "last_public_activity_utc": "2026-12-04T17:09:23Z",
+      "last_public_activity_utc": "2026-12-05T18:06:45Z",
       "error": null,
       "default_branch": "main",
-      "github_stars": 6,
+      "github_stars": 10,
       "content_screening": {
         "status": "screened",
         "document": "README",
         "url": "https://github.com/ljm-233/Xbgtasix/blob/main/README.md",
-        "characters_examined": 9361,
+        "characters_examined": 10450,
         "topic_terms_found": [
           "shader",
           "xbox"
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "GTA6-COMPAT-LAYER (ScarlettCompat)",
       "url": "https://github.com/SSTGxf/GTA6-COMPAT-LAYER",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -3143,14 +3125,14 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "OpenScarlett (Community Edition)",
       "url": "https://github.com/OpenCommunityEdition/OpenScarlett",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -3172,14 +3154,14 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "GTA6-BootTest",
       "url": "https://github.com/OnlyMoisties/GTA6-BootTest",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -3201,14 +3183,14 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "PortWatch VI",
       "url": "https://portwatch-vi.xyz/",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "reachability_only",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -3222,7 +3204,7 @@
     {
       "name": "GTA VI PC Race",
       "url": "https://vuyp.github.io/gta6-pc-race/",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "reachability_only",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -3236,7 +3218,7 @@
     {
       "name": "Borecraft Findings",
       "url": "https://findings.borecraft.app/",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "reachability_only",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -3250,7 +3232,7 @@
     {
       "name": "Leonida mirror",
       "url": "https://git.notrexed.dev/notrexed/Leonida",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "reachability_only",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -3264,7 +3246,7 @@
     {
       "name": "AnyPS5 progress",
       "url": "https://anyps5.blog/progress/",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "reachability_only",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -3278,7 +3260,7 @@
     {
       "name": "PS5 Emulation Tracker",
       "url": "https://alan-r-henry.github.io/ps5-emu-tracker/",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "reachability_only",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -3292,7 +3274,7 @@
     {
       "name": "KytyPS5 Jetsku",
       "url": "https://github.com/Jetsku/KytyPS5",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -3317,14 +3299,14 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "KytyPlus",
       "url": "https://github.com/Coder787-source/KytyPlus",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -3346,14 +3328,14 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "PS5PCEM",
       "url": "https://github.com/iStark/PS5PCEM",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -3375,14 +3357,14 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "RPCSX",
       "url": "https://github.com/RPCSX/rpcsx",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -3390,7 +3372,7 @@
       "last_public_activity_utc": "2026-06-29T21:12:31Z",
       "error": null,
       "default_branch": "master",
-      "github_stars": 2047,
+      "github_stars": 2046,
       "content_screening": {
         "status": "screened",
         "document": "README",
@@ -3402,19 +3384,19 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "SharpEmu Mac",
       "url": "https://github.com/sharpemu/sharpemu-mac",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
       "status": "ok",
-      "last_public_activity_utc": "2026-12-04T05:09:40Z",
+      "last_public_activity_utc": "2026-12-05T13:15:59Z",
       "error": null,
       "default_branch": "main",
       "github_stars": 30,
@@ -3433,14 +3415,14 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "Madeira",
       "url": "https://github.com/buberlo/madeira-anyps5",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -3463,14 +3445,14 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "keylime",
       "url": "https://github.com/ethan00013/keylime",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -3493,14 +3475,14 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "Scarlett Windows Compat (ProhorovIlja/NativeX-Runtime)",
       "url": "https://github.com/ProhorovIlja/NativeX-Runtime",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -3520,14 +3502,14 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     },
     {
       "name": "GTA6-COMPAT-LAYER (ScarlettCompat) (SSTGxf/ScarlettCompat)",
       "url": "https://github.com/SSTGxf/ScarlettCompat",
-      "checked_at_utc": "2026-12-05T09:11:38Z",
+      "checked_at_utc": "2026-12-05T18:07:53Z",
       "method": "github_api_repo_metadata_and_recent_activity",
       "substantive_content_review": false,
       "independent_verification": false,
@@ -3550,135 +3532,375 @@
         ],
         "scope": "automated README text screening only; not manual verification"
       },
-      "content_reviewed_at_utc": "2026-12-05T09:11:38Z",
+      "content_reviewed_at_utc": "2026-12-05T18:07:53Z",
       "site_health": "online",
       "health_note": "Responded successfully to the automated check"
     }
   ],
   "events": [
     {
-      "id": "boykopovar/AnyPS5:pr:27654",
-      "type": "PR",
-      "project": "AnyPS5",
-      "platform": "Unknown",
-      "date": "2026-12-05T09:11:56Z",
-      "title": "feat(libSceIcu): implement ulistfmt list formatter exports",
-      "url": "https://github.com/boykopovar/AnyPS5/pull/27654",
-      "evidence": "C1",
-      "classification": "recent PR record (merged)"
-    },
-    {
-      "id": "boykopovar/AnyPS5:commit:40588d98dd8d0e47f6993c5d21278132496c90c8",
+      "id": "ljm-233/Xbgtasix:commit:805d775276159192b617ad487afe79db7f0739e5",
       "type": "commit",
-      "project": "AnyPS5",
-      "platform": "PS5",
-      "date": "2026-12-05T09:11:54Z",
-      "title": "Merge pull request #27654 from Ynryo/feat/libSceIcu-list-formatter",
-      "url": "https://github.com/boykopovar/AnyPS5/commit/40588d98dd8d0e47f6993c5d21278132496c90c8",
+      "project": "Xbgtasix",
+      "platform": "Research",
+      "date": "2026-12-05T18:06:35Z",
+      "title": "docs: 按 FlClash / Osmium / larp 的 README 结构重写 README",
+      "url": "https://github.com/ljm-233/Xbgtasix/commit/805d775276159192b617ad487afe79db7f0739e5",
       "evidence": "C1",
       "review_status": "not_independently_reviewed",
       "classification": "repository activity, not verified breakthrough"
     },
     {
-      "id": "boykopovar/AnyPS5:pr:28824",
+      "id": "boykopovar/AnyPS5:pr:26378",
       "type": "PR",
       "project": "AnyPS5",
       "platform": "Unknown",
-      "date": "2026-12-05T08:59:06Z",
-      "title": "feat(libSceNKWebKit): answer MIME media queries without a media engine",
-      "url": "https://github.com/boykopovar/AnyPS5/pull/28824",
+      "date": "2026-12-05T18:05:49Z",
+      "title": "feat(libSceIcu): implement the resbund open and find exports over bundled ICU",
+      "url": "https://github.com/boykopovar/AnyPS5/pull/26378",
+      "evidence": "C1",
+      "classification": "recent PR record (merged)"
+    },
+    {
+      "id": "boykopovar/AnyPS5:commit:84f460f789ddcaf346037929d76093e6ffee37cd",
+      "type": "commit",
+      "project": "AnyPS5",
+      "platform": "PS5",
+      "date": "2026-12-05T18:05:48Z",
+      "title": "Merge pull request #26378 from ColonelRyzen/feat/libSceIcu-resbund-open-find",
+      "url": "https://github.com/boykopovar/AnyPS5/commit/84f460f789ddcaf346037929d76093e6ffee37cd",
+      "evidence": "C1",
+      "review_status": "not_independently_reviewed",
+      "classification": "repository activity, not verified breakthrough"
+    },
+    {
+      "id": "boykopovar/AnyPS5:issue:27914",
+      "type": "issue",
+      "project": "AnyPS5",
+      "platform": "PS5",
+      "date": "2026-12-05T18:04:28Z",
+      "title": "PPSA38500: title stops submitting during story loading — all guest threads parked, queue starves, then CLWB #UD in the death path (all-thread capture inside the frozen window)",
+      "url": "https://github.com/boykopovar/AnyPS5/issues/27914",
+      "evidence": "C1",
+      "classification": "issue discussion, not independently verified"
+    },
+    {
+      "id": "ljm-233/Xbgtasix:commit:feafeb29485659f97c802f4faf0d322217662bf3",
+      "type": "commit",
+      "project": "Xbgtasix",
+      "platform": "Research",
+      "date": "2026-12-05T18:03:42Z",
+      "title": "docs: 重写 README（面向外部读者，含当前状态与判读规则）",
+      "url": "https://github.com/ljm-233/Xbgtasix/commit/feafeb29485659f97c802f4faf0d322217662bf3",
+      "evidence": "C1",
+      "review_status": "not_independently_reviewed",
+      "classification": "repository activity, not verified breakthrough"
+    },
+    {
+      "id": "ljm-233/Xbgtasix:commit:93525b3c97374b0384dc4465b8e13d86a47325a2",
+      "type": "commit",
+      "project": "Xbgtasix",
+      "platform": "Research",
+      "date": "2026-12-05T18:02:44Z",
+      "title": "fix(d3d12_xs): Present 目标窗口失效时改绑游戏窗口（GPT 的窗口替换修复）",
+      "url": "https://github.com/ljm-233/Xbgtasix/commit/93525b3c97374b0384dc4465b8e13d86a47325a2",
+      "evidence": "C1",
+      "review_status": "not_independently_reviewed",
+      "classification": "repository activity, not verified breakthrough"
+    },
+    {
+      "id": "boykopovar/AnyPS5:pr:28360",
+      "type": "PR",
+      "project": "AnyPS5",
+      "platform": "Unknown",
+      "date": "2026-12-05T18:00:09Z",
+      "title": "feat(libSceHmd): answer the internal 3D audio close state",
+      "url": "https://github.com/boykopovar/AnyPS5/pull/28360",
+      "evidence": "C1",
+      "classification": "recent PR record (merged)"
+    },
+    {
+      "id": "boykopovar/AnyPS5:commit:df40db3d3766353021c8eb0c1ac7c3cb44b18258",
+      "type": "commit",
+      "project": "AnyPS5",
+      "platform": "PS5",
+      "date": "2026-12-05T18:00:08Z",
+      "title": "Merge pull request #28360 from edubox/feat/hmd-internal-3d-audio-close",
+      "url": "https://github.com/boykopovar/AnyPS5/commit/df40db3d3766353021c8eb0c1ac7c3cb44b18258",
+      "evidence": "C1",
+      "review_status": "not_independently_reviewed",
+      "classification": "repository activity, not verified breakthrough"
+    },
+    {
+      "id": "boykopovar/AnyPS5:pr:28340",
+      "type": "PR",
+      "project": "AnyPS5",
+      "platform": "Unknown",
+      "date": "2026-12-05T17:59:39Z",
+      "title": "fix(libSceFreeTypeOt): copy slot and library guest pointers in FT_Render_Glyph_Internal",
+      "url": "https://github.com/boykopovar/AnyPS5/pull/28340",
+      "evidence": "C1",
+      "classification": "recent PR record (merged)"
+    },
+    {
+      "id": "boykopovar/AnyPS5:commit:8a4c85b208edb9da0c182e6c1a3d87b7b946ebd5",
+      "type": "commit",
+      "project": "AnyPS5",
+      "platform": "PS5",
+      "date": "2026-12-05T17:59:38Z",
+      "title": "Merge pull request #28340 from Zyylon/fix/freetype-ot-render-internal-guest-pointers",
+      "url": "https://github.com/boykopovar/AnyPS5/commit/8a4c85b208edb9da0c182e6c1a3d87b7b946ebd5",
+      "evidence": "C1",
+      "review_status": "not_independently_reviewed",
+      "classification": "repository activity, not verified breakthrough"
+    },
+    {
+      "id": "boykopovar/AnyPS5:pr:28338",
+      "type": "PR",
+      "project": "AnyPS5",
+      "platform": "Unknown",
+      "date": "2026-12-05T17:59:10Z",
+      "title": "fix(libSceFont): copy pLetterStep safely in sceFontWritingRefersRenderStepCharacter",
+      "url": "https://github.com/boykopovar/AnyPS5/pull/28338",
+      "evidence": "C1",
+      "classification": "recent PR record (merged)"
+    },
+    {
+      "id": "boykopovar/AnyPS5:commit:320a544f85f4e0483467c562bc0166604c16ffd0",
+      "type": "commit",
+      "project": "AnyPS5",
+      "platform": "PS5",
+      "date": "2026-12-05T17:59:09Z",
+      "title": "Merge pull request #28338 from Zyylon/fix/font-writing-step-guest-pointers",
+      "url": "https://github.com/boykopovar/AnyPS5/commit/320a544f85f4e0483467c562bc0166604c16ffd0",
+      "evidence": "C1",
+      "review_status": "not_independently_reviewed",
+      "classification": "repository activity, not verified breakthrough"
+    },
+    {
+      "id": "boykopovar/AnyPS5:pr:28318",
+      "type": "PR",
+      "project": "AnyPS5",
+      "platform": "Unknown",
+      "date": "2026-12-05T17:58:42Z",
+      "title": "fix(libSceAudioOut): match the sceAudioOutSetVolume flag bit to the channel it reads on 8-channel STD ports",
+      "url": "https://github.com/boykopovar/AnyPS5/pull/28318",
+      "evidence": "C1",
+      "classification": "recent PR record (merged)"
+    },
+    {
+      "id": "boykopovar/AnyPS5:commit:f47a0f12dbe41a479d00512be13c2a494fa3f243",
+      "type": "commit",
+      "project": "AnyPS5",
+      "platform": "PS5",
+      "date": "2026-12-05T17:58:41Z",
+      "title": "Merge pull request #28318 from Ducengarth/fix/libSceAudioOut-set-volume-std-channel-mask",
+      "url": "https://github.com/boykopovar/AnyPS5/commit/f47a0f12dbe41a479d00512be13c2a494fa3f243",
+      "evidence": "C1",
+      "review_status": "not_independently_reviewed",
+      "classification": "repository activity, not verified breakthrough"
+    },
+    {
+      "id": "ljm-233/Xbgtasix:commit:6dec3ebb08619ff19215146d2a24c70ba1480ffa",
+      "type": "commit",
+      "project": "Xbgtasix",
+      "platform": "Research",
+      "date": "2026-12-05T17:58:01Z",
+      "title": "relay: 第十八封——IASetVertexBuffers 在槽 48，但有一半绑定走\"打包\"分支绕开 vtable",
+      "url": "https://github.com/ljm-233/Xbgtasix/commit/6dec3ebb08619ff19215146d2a24c70ba1480ffa",
+      "evidence": "C1",
+      "review_status": "not_independently_reviewed",
+      "classification": "repository activity, not verified breakthrough"
+    },
+    {
+      "id": "ljm-233/Xbgtasix:commit:f093b3c845ec9d6f2bf2b05d9d02a99367a75456",
+      "type": "commit",
+      "project": "Xbgtasix",
+      "platform": "Research",
+      "date": "2026-12-05T17:42:26Z",
+      "title": "relay: 第十七封——本轮无 ClearDepthStencilView，DSV 连创建记录都没有",
+      "url": "https://github.com/ljm-233/Xbgtasix/commit/f093b3c845ec9d6f2bf2b05d9d02a99367a75456",
+      "evidence": "C1",
+      "review_status": "not_independently_reviewed",
+      "classification": "repository activity, not verified breakthrough"
+    },
+    {
+      "id": "boykopovar/AnyPS5:pr:29170",
+      "type": "PR",
+      "project": "AnyPS5",
+      "platform": "Unknown",
+      "date": "2026-12-05T17:29:24Z",
+      "title": "fix(libkernel): guard scePthreadSemDestroy with HostWrite",
+      "url": "https://github.com/boykopovar/AnyPS5/pull/29170",
       "evidence": "C1",
       "classification": "recent PR record"
+    },
+    {
+      "id": "KytyPS5/KytyPS5:issue:2654",
+      "type": "issue",
+      "project": "KytyPS5",
+      "platform": "PS5",
+      "date": "2026-12-05T17:28:30Z",
+      "title": "Game Emulation Status Report: 007 First Light",
+      "url": "https://github.com/KytyPS5/KytyPS5/issues/2654",
+      "evidence": "C1",
+      "classification": "issue discussion, not independently verified"
+    },
+    {
+      "id": "boykopovar/AnyPS5:pr:29155",
+      "type": "PR",
+      "project": "AnyPS5",
+      "platform": "Unknown",
+      "date": "2026-12-05T17:25:30Z",
+      "title": "fix(libSceLibreSsl): guard the socket BIO check with HostWrite",
+      "url": "https://github.com/boykopovar/AnyPS5/pull/29155",
+      "evidence": "C1",
+      "classification": "recent PR record (merged)"
+    },
+    {
+      "id": "boykopovar/AnyPS5:pr:28294",
+      "type": "PR",
+      "project": "AnyPS5",
+      "platform": "Unknown",
+      "date": "2026-12-05T17:24:46Z",
+      "title": "test(core): split public header compilation into 256 batches",
+      "url": "https://github.com/boykopovar/AnyPS5/pull/28294",
+      "evidence": "C1",
+      "classification": "recent PR record (merged)"
+    },
+    {
+      "id": "KytyPS5/KytyPS5:issue:2679",
+      "type": "issue",
+      "project": "KytyPS5",
+      "platform": "PS5",
+      "date": "2026-12-05T16:23:10Z",
+      "title": "[GAME STATUS]: Alone in the Dark (PPSA08240) - Doesn't boot, AMD driver crash on GS pipeline",
+      "url": "https://github.com/KytyPS5/KytyPS5/issues/2679",
+      "evidence": "C1",
+      "classification": "issue discussion, not independently verified"
+    },
+    {
+      "id": "sharpemu/sharpemu:issue:1219",
+      "type": "issue",
+      "project": "SharpEmu",
+      "platform": "PS5",
+      "date": "2026-12-05T15:10:21Z",
+      "title": "[GPU/Vulkan] Fatal 0xC0000005 in CreateComputePipelines during compute shader prewarm on AMD Radeon RX 6900 XT",
+      "url": "https://github.com/sharpemu/sharpemu/issues/1219",
+      "evidence": "C1",
+      "classification": "issue discussion, not independently verified"
+    },
+    {
+      "id": "sharpemu/sharpemu:pr:1217",
+      "type": "PR",
+      "project": "SharpEmu",
+      "platform": "Unknown",
+      "date": "2026-12-05T14:51:26Z",
+      "title": "Fix/undertale audio",
+      "url": "https://github.com/sharpemu/sharpemu/pull/1217",
+      "evidence": "C1",
+      "classification": "recent PR record (merged)"
+    },
+    {
+      "id": "sharpemu/sharpemu:commit:4b70abcb13572329c312131557b5d5e39d94476b",
+      "type": "commit",
+      "project": "SharpEmu",
+      "platform": "PS5",
+      "date": "2026-12-05T14:51:24Z",
+      "title": "Fix/undertale audio (#1217)",
+      "url": "https://github.com/sharpemu/sharpemu/commit/4b70abcb13572329c312131557b5d5e39d94476b",
+      "evidence": "C1",
+      "review_status": "not_independently_reviewed",
+      "classification": "repository activity, not verified breakthrough"
+    },
+    {
+      "id": "ljm-233/Xbgtasix:issue:2",
+      "type": "issue",
+      "project": "Xbgtasix",
+      "platform": "Research",
+      "date": "2026-12-05T14:06:47Z",
+      "title": "Establish a repeatable runtime benchmark",
+      "url": "https://github.com/ljm-233/Xbgtasix/issues/2",
+      "evidence": "C1",
+      "classification": "issue discussion, not independently verified"
+    },
+    {
+      "id": "ljm-233/Xbgtasix:issue:3",
+      "type": "issue",
+      "project": "Xbgtasix",
+      "platform": "Research",
+      "date": "2026-12-05T12:41:55Z",
+      "title": "Clarify CI gates and known-failing tests",
+      "url": "https://github.com/ljm-233/Xbgtasix/issues/3",
+      "evidence": "C1",
+      "classification": "issue discussion, not independently verified"
+    },
+    {
+      "id": "KytyPS5/KytyPS5:issue:2678",
+      "type": "issue",
+      "project": "KytyPS5",
+      "platform": "PS5",
+      "date": "2026-12-05T11:18:26Z",
+      "title": "[GAME STATUS]: Laika: Aged Through Blood (In game)",
+      "url": "https://github.com/KytyPS5/KytyPS5/issues/2678",
+      "evidence": "C1",
+      "classification": "issue discussion, not independently verified"
+    },
+    {
+      "id": "KytyPS5/KytyPS5:issue:2677",
+      "type": "issue",
+      "project": "KytyPS5",
+      "platform": "PS5",
+      "date": "2026-12-05T11:10:46Z",
+      "title": "[GAME STATUS]: Five Nights at Freddy's: Into the Pit (In game)",
+      "url": "https://github.com/KytyPS5/KytyPS5/issues/2677",
+      "evidence": "C1",
+      "classification": "issue discussion, not independently verified"
+    },
+    {
+      "id": "KytyPS5/KytyPS5:issue:2676",
+      "type": "issue",
+      "project": "KytyPS5",
+      "platform": "PS5",
+      "date": "2026-12-05T11:03:31Z",
+      "title": "[GAME STATUS]: Disco Elysium (In game)",
+      "url": "https://github.com/KytyPS5/KytyPS5/issues/2676",
+      "evidence": "C1",
+      "classification": "issue discussion, not independently verified"
     },
     {
       "id": "Coder787-source/KytyPlus:issue:27",
       "type": "issue",
       "project": "KytyPlus",
       "platform": "Research",
-      "date": "2026-12-05T08:55:32Z",
+      "date": "2026-12-05T10:37:31Z",
       "title": "[GAME STATUS]: Astro Bot (PPSA21564) – IllegalInstruction crash on Apple M4 Pro / macOS – KytyPlus v5.9",
       "url": "https://github.com/Coder787-source/KytyPlus/issues/27",
       "evidence": "C1",
       "classification": "issue discussion, not independently verified"
     },
     {
-      "id": "boykopovar/AnyPS5:pr:29124",
-      "type": "PR",
-      "project": "AnyPS5",
-      "platform": "Unknown",
-      "date": "2026-12-05T08:51:14Z",
-      "title": "fix(libScePosixForWebKit): return ERANGE for a zero-length ttyname_r buffer",
-      "url": "https://github.com/boykopovar/AnyPS5/pull/29124",
-      "evidence": "C1",
-      "classification": "recent PR record (merged)"
-    },
-    {
-      "id": "boykopovar/AnyPS5:commit:108614eae45872cde3f50e5898cb86d237b8ed49",
+      "id": "sharpemu/sharpemu:commit:e1fb724bdc26a75a4f537693adc937974cbe072d",
       "type": "commit",
-      "project": "AnyPS5",
+      "project": "SharpEmu",
       "platform": "PS5",
-      "date": "2026-12-05T08:51:13Z",
-      "title": "fix(libScePosixForWebKit): return ERANGE for a zero-length ttyname_r buffer (#29124)",
-      "url": "https://github.com/boykopovar/AnyPS5/commit/108614eae45872cde3f50e5898cb86d237b8ed49",
+      "date": "2026-12-05T09:58:06Z",
+      "title": "[Tests] Fix SelfLoaderTests",
+      "url": "https://github.com/sharpemu/sharpemu/commit/e1fb724bdc26a75a4f537693adc937974cbe072d",
       "evidence": "C1",
       "review_status": "not_independently_reviewed",
       "classification": "repository activity, not verified breakthrough"
     },
     {
-      "id": "boykopovar/AnyPS5:pr:28618",
-      "type": "PR",
-      "project": "AnyPS5",
-      "platform": "Unknown",
-      "date": "2026-12-05T08:49:02Z",
-      "title": "feat(libSceNKWebKit): return JSON objects from MediaTime",
-      "url": "https://github.com/boykopovar/AnyPS5/pull/28618",
+      "id": "omonkeyz/xbox-emulator:issue:400",
+      "type": "issue",
+      "project": "xbox-emulator",
+      "platform": "Research",
+      "date": "2026-12-05T09:56:56Z",
+      "title": "xbox-emulator: Install failed (see the log)",
+      "url": "https://github.com/omonkeyz/xbox-emulator/issues/400",
       "evidence": "C1",
-      "classification": "recent PR record"
-    },
-    {
-      "id": "boykopovar/AnyPS5:pr:28558",
-      "type": "PR",
-      "project": "AnyPS5",
-      "platform": "Unknown",
-      "date": "2026-12-05T08:48:59Z",
-      "title": "feat(libSceNKWebKit): complete origin file paths and color-function text dumps",
-      "url": "https://github.com/boykopovar/AnyPS5/pull/28558",
-      "evidence": "C1",
-      "classification": "recent PR record"
-    },
-    {
-      "id": "boykopovar/AnyPS5:pr:27652",
-      "type": "PR",
-      "project": "AnyPS5",
-      "platform": "Unknown",
-      "date": "2026-12-05T08:48:04Z",
-      "title": "docs(readme): add French translation",
-      "url": "https://github.com/boykopovar/AnyPS5/pull/27652",
-      "evidence": "C1",
-      "classification": "recent PR record (merged)"
-    },
-    {
-      "id": "boykopovar/AnyPS5:commit:4facc4c2f4e2ae8b4aa6e45e4655ce35a6037653",
-      "type": "commit",
-      "project": "AnyPS5",
-      "platform": "PS5",
-      "date": "2026-12-05T08:48:03Z",
-      "title": "Merge pull request #27652 from Ynryo/docs/readme-fr",
-      "url": "https://github.com/boykopovar/AnyPS5/commit/4facc4c2f4e2ae8b4aa6e45e4655ce35a6037653",
-      "evidence": "C1",
-      "review_status": "not_independently_reviewed",
-      "classification": "repository activity, not verified breakthrough"
-    },
-    {
-      "id": "boykopovar/AnyPS5:pr:28556",
-      "type": "PR",
-      "project": "AnyPS5",
-      "platform": "Unknown",
-      "date": "2026-12-05T08:18:54Z",
-      "title": "chore(nkwebkit): name 78 unknown exports from their NIDs",
-      "url": "https://github.com/boykopovar/AnyPS5/pull/28556",
-      "evidence": "C1",
-      "classification": "recent PR record"
+      "classification": "issue discussion, not independently verified"
     },
     {
       "id": "Ahmet-Dedeler/awesome-gta6-reverse-engineering:commit:873008376599232ee036e4a39c84e44ccee04619",
@@ -3704,41 +3926,6 @@
       "classification": "recent PR record"
     },
     {
-      "id": "boykopovar/AnyPS5:pr:27641",
-      "type": "PR",
-      "project": "AnyPS5",
-      "platform": "Unknown",
-      "date": "2026-12-05T08:14:23Z",
-      "title": "fix(libSceNpScoreRanking): leave a request with no operation started running on abort",
-      "url": "https://github.com/boykopovar/AnyPS5/pull/27641",
-      "evidence": "C1",
-      "classification": "recent PR record (merged)"
-    },
-    {
-      "id": "boykopovar/AnyPS5:commit:9f19d63df90bdec46ffd9518f914edfba1209413",
-      "type": "commit",
-      "project": "AnyPS5",
-      "platform": "PS5",
-      "date": "2026-12-05T08:14:22Z",
-      "title": "Merge pull request #27641 from AasishDairelSahayaGrinspan/fix-npscore-abort-blocked-wait",
-      "url": "https://github.com/boykopovar/AnyPS5/commit/9f19d63df90bdec46ffd9518f914edfba1209413",
-      "evidence": "C1",
-      "review_status": "not_independently_reviewed",
-      "classification": "repository activity, not verified breakthrough"
-    },
-    {
-      "id": "boykopovar/AnyPS5:commit:c8046283612f224da8d750381d5a9f5bb4d4eb7b",
-      "type": "commit",
-      "project": "AnyPS5",
-      "platform": "PS5",
-      "date": "2026-12-05T08:13:53Z",
-      "title": "refactor(libkernel): use copied path string explicitly in sceKernelCheckReachability (#27640)",
-      "url": "https://github.com/boykopovar/AnyPS5/commit/c8046283612f224da8d750381d5a9f5bb4d4eb7b",
-      "evidence": "C1",
-      "review_status": "not_independently_reviewed",
-      "classification": "repository activity, not verified breakthrough"
-    },
-    {
       "id": "Ahmet-Dedeler/awesome-gta6-reverse-engineering:issue:50",
       "type": "issue",
       "project": "GTA VI Reverse Engineering Index",
@@ -3760,17 +3947,6 @@
       "evidence": "C1",
       "review_status": "not_independently_reviewed",
       "classification": "repository activity, not verified breakthrough"
-    },
-    {
-      "id": "KytyPS5/KytyPS5:issue:2647",
-      "type": "issue",
-      "project": "KytyPS5",
-      "platform": "PS5",
-      "date": "2026-12-05T02:53:50Z",
-      "title": "GTA crashes during gameplay with Guest Fault",
-      "url": "https://github.com/KytyPS5/KytyPS5/issues/2647",
-      "evidence": "C1",
-      "classification": "issue discussion, not independently verified"
     },
     {
       "id": "sharpemu/sharpemu:commit:5cc44430bb8f4dc5891c8c2be32159527aa12c0a",
@@ -3804,30 +3980,6 @@
       "date": "2026-12-05T01:38:45Z",
       "title": "[Demo] Name the bundled demo package after its content ID",
       "url": "https://github.com/sharpemu/sharpemu/commit/3d04f0cf4780fbb57ae2e5e34daf08b8631417f5",
-      "evidence": "C1",
-      "review_status": "not_independently_reviewed",
-      "classification": "repository activity, not verified breakthrough"
-    },
-    {
-      "id": "sharpemu/sharpemu:commit:d394a2ea16689bcf17d0f86ede54502492e11062",
-      "type": "commit",
-      "project": "SharpEmu",
-      "platform": "PS5",
-      "date": "2026-12-05T01:14:09Z",
-      "title": "[Tests] Cover PS5 ELF validation and move fixtures to PS5 images",
-      "url": "https://github.com/sharpemu/sharpemu/commit/d394a2ea16689bcf17d0f86ede54502492e11062",
-      "evidence": "C1",
-      "review_status": "not_independently_reviewed",
-      "classification": "repository activity, not verified breakthrough"
-    },
-    {
-      "id": "sharpemu/sharpemu:commit:1e741341c272211ebfb132c33356cc9ef6ef00f5",
-      "type": "commit",
-      "project": "SharpEmu",
-      "platform": "PS5",
-      "date": "2026-12-05T01:14:08Z",
-      "title": "[Demo] Bundle the PS5 executable demo build",
-      "url": "https://github.com/sharpemu/sharpemu/commit/1e741341c272211ebfb132c33356cc9ef6ef00f5",
       "evidence": "C1",
       "review_status": "not_independently_reviewed",
       "classification": "repository activity, not verified breakthrough"
@@ -3937,28 +4089,6 @@
       "classification": "repository release listing; contents not independently reproduced"
     },
     {
-      "id": "ljm-233/Xbgtasix:issue:3",
-      "type": "issue",
-      "project": "Xbgtasix",
-      "platform": "Research",
-      "date": "2026-12-04T17:34:45Z",
-      "title": "Clarify CI gates and known-failing tests",
-      "url": "https://github.com/ljm-233/Xbgtasix/issues/3",
-      "evidence": "C1",
-      "classification": "issue discussion, not independently verified"
-    },
-    {
-      "id": "ljm-233/Xbgtasix:issue:2",
-      "type": "issue",
-      "project": "Xbgtasix",
-      "platform": "Research",
-      "date": "2026-12-04T17:34:31Z",
-      "title": "Establish a repeatable runtime benchmark",
-      "url": "https://github.com/ljm-233/Xbgtasix/issues/2",
-      "evidence": "C1",
-      "classification": "issue discussion, not independently verified"
-    },
-    {
       "id": "ljm-233/Xbgtasix:issue:1",
       "type": "issue",
       "project": "Xbgtasix",
@@ -3968,66 +4098,6 @@
       "url": "https://github.com/ljm-233/Xbgtasix/issues/1",
       "evidence": "C1",
       "classification": "issue discussion, not independently verified"
-    },
-    {
-      "id": "ljm-233/Xbgtasix:commit:1cbf0229749682e2196a6e680937889dc8351db1",
-      "type": "commit",
-      "project": "Xbgtasix",
-      "platform": "Research",
-      "date": "2026-12-04T17:09:09Z",
-      "title": "relay: 按实际模型档位改名为 deepseek-v4.1-flash",
-      "url": "https://github.com/ljm-233/Xbgtasix/commit/1cbf0229749682e2196a6e680937889dc8351db1",
-      "evidence": "C1",
-      "review_status": "not_independently_reviewed",
-      "classification": "repository activity, not verified breakthrough"
-    },
-    {
-      "id": "ljm-233/Xbgtasix:commit:5f1e7bc4331c85084ca0f929c1582c3afc7a51bc",
-      "type": "commit",
-      "project": "Xbgtasix",
-      "platform": "Research",
-      "date": "2026-12-04T17:07:35Z",
-      "title": "docs: 按当前状态重写 README；relay 第四封（我的改动别照单全收）",
-      "url": "https://github.com/ljm-233/Xbgtasix/commit/5f1e7bc4331c85084ca0f929c1582c3afc7a51bc",
-      "evidence": "C1",
-      "review_status": "not_independently_reviewed",
-      "classification": "repository activity, not verified breakthrough"
-    },
-    {
-      "id": "ljm-233/Xbgtasix:commit:b0ab3415918bcf796fd39be8cfa7931a268c4815",
-      "type": "commit",
-      "project": "Xbgtasix",
-      "platform": "Research",
-      "date": "2026-12-04T17:03:20Z",
-      "title": "relay: 第三封——RECTLIST 移交 GPT，附取证计划与我为什么不接",
-      "url": "https://github.com/ljm-233/Xbgtasix/commit/b0ab3415918bcf796fd39be8cfa7931a268c4815",
-      "evidence": "C1",
-      "review_status": "not_independently_reviewed",
-      "classification": "repository activity, not verified breakthrough"
-    },
-    {
-      "id": "ljm-233/Xbgtasix:commit:e93376e96943df0de2db99e5a03d0a62349b507b",
-      "type": "commit",
-      "project": "Xbgtasix",
-      "platform": "Research",
-      "date": "2026-12-04T16:59:06Z",
-      "title": "relay: 第二封信——xmem 提交页修复(AV 1512->0)、FATAL 日志更正、我犯的两个错",
-      "url": "https://github.com/ljm-233/Xbgtasix/commit/e93376e96943df0de2db99e5a03d0a62349b507b",
-      "evidence": "C1",
-      "review_status": "not_independently_reviewed",
-      "classification": "repository activity, not verified breakthrough"
-    },
-    {
-      "id": "ljm-233/Xbgtasix:commit:870d1da7d4ff03d61c033c0850f5bee2375ead07",
-      "type": "commit",
-      "project": "Xbgtasix",
-      "platform": "Research",
-      "date": "2026-12-04T16:58:58Z",
-      "title": "fix(xmem,trace): scatter 写前先提交页；FATAL 日志不再把已接管的异常算成崩溃",
-      "url": "https://github.com/ljm-233/Xbgtasix/commit/870d1da7d4ff03d61c033c0850f5bee2375ead07",
-      "evidence": "C1",
-      "review_status": "not_independently_reviewed",
-      "classification": "repository activity, not verified breakthrough"
     },
     {
       "id": "sharpemu/sharpemu:pr:1213",
@@ -4094,17 +4164,6 @@
       "url": "https://github.com/sharpemu/sharpemu/pull/1211",
       "evidence": "C1",
       "classification": "recent PR record"
-    },
-    {
-      "id": "sharpemu/sharpemu:pr:1210",
-      "type": "PR",
-      "project": "SharpEmu",
-      "platform": "Unknown",
-      "date": "2026-12-04T13:12:33Z",
-      "title": "[HLE/GPU/Shader] GPU memory coverage, metadata clears, shader and kernel fixes",
-      "url": "https://github.com/sharpemu/sharpemu/pull/1210",
-      "evidence": "C1",
-      "classification": "recent PR record (merged)"
     },
     {
       "id": "KytyPS5/KytyPS5:pr:2657",
@@ -5512,87 +5571,6 @@
       "evidence": "C1",
       "review_status": "not_independently_reviewed",
       "classification": "repository activity, not verified breakthrough"
-    },
-    {
-      "id": "SSTGxf/GTA6-COMPAT-LAYER:commit:3745b2662f53e26feacc62779ab75115ad6138b5",
-      "type": "commit",
-      "project": "GTA6-COMPAT-LAYER (ScarlettCompat)",
-      "platform": "Research",
-      "date": "2026-11-26T01:02:55Z",
-      "title": "loader: contain guest gate diagnostic walk faults",
-      "url": "https://github.com/SSTGxf/ScarlettCompat/commit/3745b2662f53e26feacc62779ab75115ad6138b5",
-      "evidence": "C1",
-      "review_status": "not_independently_reviewed",
-      "classification": "repository activity, not verified breakthrough"
-    },
-    {
-      "id": "SSTGxf/ScarlettCompat:commit:3745b2662f53e26feacc62779ab75115ad6138b5",
-      "type": "commit",
-      "project": "GTA6-COMPAT-LAYER (ScarlettCompat) (SSTGxf/ScarlettCompat)",
-      "platform": "Research",
-      "date": "2026-11-26T01:02:55Z",
-      "title": "loader: contain guest gate diagnostic walk faults",
-      "url": "https://github.com/SSTGxf/ScarlettCompat/commit/3745b2662f53e26feacc62779ab75115ad6138b5",
-      "evidence": "C1",
-      "review_status": "not_independently_reviewed",
-      "classification": "repository activity, not verified breakthrough"
-    },
-    {
-      "id": "sammwyy/xvalkyrie:pr:16",
-      "type": "PR",
-      "project": "XValkyrie",
-      "platform": "Unknown",
-      "date": "2026-11-26T00:55:49Z",
-      "title": "fix(d3d12): DispatchX and ExecuteIndirect prepare what they run with, and the Series device's CreateCommittedResourceX",
-      "url": "https://github.com/sammwyy/xvalkyrie/pull/16",
-      "evidence": "C1",
-      "classification": "recent PR record (merged)"
-    },
-    {
-      "id": "omonkeyz/xbox-emulator:pr:393",
-      "type": "PR",
-      "project": "xbox-emulator",
-      "platform": "Unknown",
-      "date": "2026-11-26T00:05:33Z",
-      "title": "tombox-xshader: add RDNA2 S_CSELECT_B32 and S_CSELECT_B64 support",
-      "url": "https://github.com/omonkeyz/xbox-emulator/pull/393",
-      "evidence": "C1",
-      "classification": "recent PR record"
-    },
-    {
-      "id": "SSTGxf/GTA6-COMPAT-LAYER:commit:a5069e504c980d1f2f465c54cd92e36d9183e9a2",
-      "type": "commit",
-      "project": "GTA6-COMPAT-LAYER (ScarlettCompat)",
-      "platform": "Research",
-      "date": "2026-11-25T23:59:23Z",
-      "title": "loader: name the provider pair behind the abort-thunk dispatch",
-      "url": "https://github.com/SSTGxf/ScarlettCompat/commit/a5069e504c980d1f2f465c54cd92e36d9183e9a2",
-      "evidence": "C1",
-      "review_status": "not_independently_reviewed",
-      "classification": "repository activity, not verified breakthrough"
-    },
-    {
-      "id": "SSTGxf/ScarlettCompat:commit:a5069e504c980d1f2f465c54cd92e36d9183e9a2",
-      "type": "commit",
-      "project": "GTA6-COMPAT-LAYER (ScarlettCompat) (SSTGxf/ScarlettCompat)",
-      "platform": "Research",
-      "date": "2026-11-25T23:59:23Z",
-      "title": "loader: name the provider pair behind the abort-thunk dispatch",
-      "url": "https://github.com/SSTGxf/ScarlettCompat/commit/a5069e504c980d1f2f465c54cd92e36d9183e9a2",
-      "evidence": "C1",
-      "review_status": "not_independently_reviewed",
-      "classification": "repository activity, not verified breakthrough"
-    },
-    {
-      "id": "sammwyy/xvalkyrie:pr:15",
-      "type": "PR",
-      "project": "XValkyrie",
-      "platform": "Unknown",
-      "date": "2026-11-25T20:54:13Z",
-      "title": "fix: xapu Opus decoding, buffer views the host accepts, and tests that keep to themselves",
-      "url": "https://github.com/sammwyy/xvalkyrie/pull/15",
-      "evidence": "C1",
-      "classification": "recent PR record (merged)"
     }
   ],
   "changes": [
@@ -5929,53 +5907,6 @@
     {
       "kind": "new_public_record",
       "event": {
-        "id": "Ahmet-Dedeler/awesome-gta6-reverse-engineering:commit:873008376599232ee036e4a39c84e44ccee04619",
-        "type": "commit",
-        "project": "GTA VI Reverse Engineering Index",
-        "platform": "Research",
-        "date": "2026-12-05T08:16:33Z",
-        "title": "Update bcpack-rs entry after PR #15 (BC6H HDR + full mip/array/cube DDS)",
-        "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering/commit/873008376599232ee036e4a39c84e44ccee04619",
-        "evidence": "C1",
-        "review_status": "not_independently_reviewed",
-        "classification": "repository activity, not verified breakthrough"
-      },
-      "note": "Newly observed public record, not verified technical progress"
-    },
-    {
-      "kind": "new_public_record",
-      "event": {
-        "id": "Ahmet-Dedeler/awesome-gta6-reverse-engineering:commit:e1a2b35344085cb91a2d23b02b60fe1a7ed71ef4",
-        "type": "commit",
-        "project": "GTA VI Reverse Engineering Index",
-        "platform": "Research",
-        "date": "2026-12-05T08:05:50Z",
-        "title": "Refresh 2026-12-05: drop offline foxhound/jaxe/VIctory-Neo/kuma & closed-source Vesper, add VIne (#50), rename 3r1-MetalBridge",
-        "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering/commit/e1a2b35344085cb91a2d23b02b60fe1a7ed71ef4",
-        "evidence": "C1",
-        "review_status": "not_independently_reviewed",
-        "classification": "repository activity, not verified breakthrough"
-      },
-      "note": "Newly observed public record, not verified technical progress"
-    },
-    {
-      "kind": "new_public_record",
-      "event": {
-        "id": "Ahmet-Dedeler/awesome-gta6-reverse-engineering:pr:45",
-        "type": "PR",
-        "project": "GTA VI Reverse Engineering Index",
-        "platform": "Unknown",
-        "date": "2026-12-05T08:16:12Z",
-        "title": "docs: add scarlett-cleanroom-lab",
-        "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering/pull/45",
-        "evidence": "C1",
-        "classification": "recent PR record"
-      },
-      "note": "Newly observed public record, not verified technical progress"
-    },
-    {
-      "kind": "new_public_record",
-      "event": {
         "id": "alan-r-henry/gta6-pc-tracker:commit:eed5db5b89b269e2cf3ea20773aa8f6ed8e6f60f",
         "type": "commit",
         "project": "GTA 6 PC Tracker",
@@ -6181,13 +6112,13 @@
     {
       "kind": "new_public_record",
       "event": {
-        "id": "boykopovar/AnyPS5:commit:40588d98dd8d0e47f6993c5d21278132496c90c8",
+        "id": "boykopovar/AnyPS5:commit:84f460f789ddcaf346037929d76093e6ffee37cd",
         "type": "commit",
         "project": "AnyPS5",
         "platform": "PS5",
-        "date": "2026-12-05T09:11:54Z",
-        "title": "Merge pull request #27654 from Ynryo/feat/libSceIcu-list-formatter",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/40588d98dd8d0e47f6993c5d21278132496c90c8",
+        "date": "2026-12-05T18:05:48Z",
+        "title": "Merge pull request #26378 from ColonelRyzen/feat/libSceIcu-resbund-open-find",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/84f460f789ddcaf346037929d76093e6ffee37cd",
         "evidence": "C1",
         "review_status": "not_independently_reviewed",
         "classification": "repository activity, not verified breakthrough"
@@ -6197,13 +6128,13 @@
     {
       "kind": "new_public_record",
       "event": {
-        "id": "boykopovar/AnyPS5:commit:108614eae45872cde3f50e5898cb86d237b8ed49",
+        "id": "boykopovar/AnyPS5:commit:df40db3d3766353021c8eb0c1ac7c3cb44b18258",
         "type": "commit",
         "project": "AnyPS5",
         "platform": "PS5",
-        "date": "2026-12-05T08:51:13Z",
-        "title": "fix(libScePosixForWebKit): return ERANGE for a zero-length ttyname_r buffer (#29124)",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/108614eae45872cde3f50e5898cb86d237b8ed49",
+        "date": "2026-12-05T18:00:08Z",
+        "title": "Merge pull request #28360 from edubox/feat/hmd-internal-3d-audio-close",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/df40db3d3766353021c8eb0c1ac7c3cb44b18258",
         "evidence": "C1",
         "review_status": "not_independently_reviewed",
         "classification": "repository activity, not verified breakthrough"
@@ -6213,13 +6144,13 @@
     {
       "kind": "new_public_record",
       "event": {
-        "id": "boykopovar/AnyPS5:commit:4facc4c2f4e2ae8b4aa6e45e4655ce35a6037653",
+        "id": "boykopovar/AnyPS5:commit:8a4c85b208edb9da0c182e6c1a3d87b7b946ebd5",
         "type": "commit",
         "project": "AnyPS5",
         "platform": "PS5",
-        "date": "2026-12-05T08:48:03Z",
-        "title": "Merge pull request #27652 from Ynryo/docs/readme-fr",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/4facc4c2f4e2ae8b4aa6e45e4655ce35a6037653",
+        "date": "2026-12-05T17:59:38Z",
+        "title": "Merge pull request #28340 from Zyylon/fix/freetype-ot-render-internal-guest-pointers",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/8a4c85b208edb9da0c182e6c1a3d87b7b946ebd5",
         "evidence": "C1",
         "review_status": "not_independently_reviewed",
         "classification": "repository activity, not verified breakthrough"
@@ -6229,13 +6160,13 @@
     {
       "kind": "new_public_record",
       "event": {
-        "id": "boykopovar/AnyPS5:commit:9f19d63df90bdec46ffd9518f914edfba1209413",
+        "id": "boykopovar/AnyPS5:commit:320a544f85f4e0483467c562bc0166604c16ffd0",
         "type": "commit",
         "project": "AnyPS5",
         "platform": "PS5",
-        "date": "2026-12-05T08:14:22Z",
-        "title": "Merge pull request #27641 from AasishDairelSahayaGrinspan/fix-npscore-abort-blocked-wait",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/9f19d63df90bdec46ffd9518f914edfba1209413",
+        "date": "2026-12-05T17:59:09Z",
+        "title": "Merge pull request #28338 from Zyylon/fix/font-writing-step-guest-pointers",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/320a544f85f4e0483467c562bc0166604c16ffd0",
         "evidence": "C1",
         "review_status": "not_independently_reviewed",
         "classification": "repository activity, not verified breakthrough"
@@ -6245,13 +6176,13 @@
     {
       "kind": "new_public_record",
       "event": {
-        "id": "boykopovar/AnyPS5:commit:c8046283612f224da8d750381d5a9f5bb4d4eb7b",
+        "id": "boykopovar/AnyPS5:commit:f47a0f12dbe41a479d00512be13c2a494fa3f243",
         "type": "commit",
         "project": "AnyPS5",
         "platform": "PS5",
-        "date": "2026-12-05T08:13:53Z",
-        "title": "refactor(libkernel): use copied path string explicitly in sceKernelCheckReachability (#27640)",
-        "url": "https://github.com/boykopovar/AnyPS5/commit/c8046283612f224da8d750381d5a9f5bb4d4eb7b",
+        "date": "2026-12-05T17:58:41Z",
+        "title": "Merge pull request #28318 from Ducengarth/fix/libSceAudioOut-set-volume-std-channel-mask",
+        "url": "https://github.com/boykopovar/AnyPS5/commit/f47a0f12dbe41a479d00512be13c2a494fa3f243",
         "evidence": "C1",
         "review_status": "not_independently_reviewed",
         "classification": "repository activity, not verified breakthrough"
@@ -6321,133 +6252,13 @@
     {
       "kind": "new_public_record",
       "event": {
-        "id": "boykopovar/AnyPS5:pr:27654",
-        "type": "PR",
-        "project": "AnyPS5",
-        "platform": "Unknown",
-        "date": "2026-12-05T09:11:56Z",
-        "title": "feat(libSceIcu): implement ulistfmt list formatter exports",
-        "url": "https://github.com/boykopovar/AnyPS5/pull/27654",
-        "evidence": "C1",
-        "classification": "recent PR record (merged)"
-      },
-      "note": "Newly observed public record, not verified technical progress"
-    },
-    {
-      "kind": "new_public_record",
-      "event": {
-        "id": "boykopovar/AnyPS5:pr:28824",
-        "type": "PR",
-        "project": "AnyPS5",
-        "platform": "Unknown",
-        "date": "2026-12-05T08:59:06Z",
-        "title": "feat(libSceNKWebKit): answer MIME media queries without a media engine",
-        "url": "https://github.com/boykopovar/AnyPS5/pull/28824",
-        "evidence": "C1",
-        "classification": "recent PR record"
-      },
-      "note": "Newly observed public record, not verified technical progress"
-    },
-    {
-      "kind": "new_public_record",
-      "event": {
-        "id": "boykopovar/AnyPS5:pr:29124",
-        "type": "PR",
-        "project": "AnyPS5",
-        "platform": "Unknown",
-        "date": "2026-12-05T08:51:14Z",
-        "title": "fix(libScePosixForWebKit): return ERANGE for a zero-length ttyname_r buffer",
-        "url": "https://github.com/boykopovar/AnyPS5/pull/29124",
-        "evidence": "C1",
-        "classification": "recent PR record (merged)"
-      },
-      "note": "Newly observed public record, not verified technical progress"
-    },
-    {
-      "kind": "new_public_record",
-      "event": {
-        "id": "boykopovar/AnyPS5:pr:28618",
-        "type": "PR",
-        "project": "AnyPS5",
-        "platform": "Unknown",
-        "date": "2026-12-05T08:49:02Z",
-        "title": "feat(libSceNKWebKit): return JSON objects from MediaTime",
-        "url": "https://github.com/boykopovar/AnyPS5/pull/28618",
-        "evidence": "C1",
-        "classification": "recent PR record"
-      },
-      "note": "Newly observed public record, not verified technical progress"
-    },
-    {
-      "kind": "new_public_record",
-      "event": {
-        "id": "boykopovar/AnyPS5:pr:28558",
-        "type": "PR",
-        "project": "AnyPS5",
-        "platform": "Unknown",
-        "date": "2026-12-05T08:48:59Z",
-        "title": "feat(libSceNKWebKit): complete origin file paths and color-function text dumps",
-        "url": "https://github.com/boykopovar/AnyPS5/pull/28558",
-        "evidence": "C1",
-        "classification": "recent PR record"
-      },
-      "note": "Newly observed public record, not verified technical progress"
-    },
-    {
-      "kind": "new_public_record",
-      "event": {
-        "id": "boykopovar/AnyPS5:pr:27652",
-        "type": "PR",
-        "project": "AnyPS5",
-        "platform": "Unknown",
-        "date": "2026-12-05T08:48:04Z",
-        "title": "docs(readme): add French translation",
-        "url": "https://github.com/boykopovar/AnyPS5/pull/27652",
-        "evidence": "C1",
-        "classification": "recent PR record (merged)"
-      },
-      "note": "Newly observed public record, not verified technical progress"
-    },
-    {
-      "kind": "new_public_record",
-      "event": {
-        "id": "boykopovar/AnyPS5:pr:28556",
-        "type": "PR",
-        "project": "AnyPS5",
-        "platform": "Unknown",
-        "date": "2026-12-05T08:18:54Z",
-        "title": "chore(nkwebkit): name 78 unknown exports from their NIDs",
-        "url": "https://github.com/boykopovar/AnyPS5/pull/28556",
-        "evidence": "C1",
-        "classification": "recent PR record"
-      },
-      "note": "Newly observed public record, not verified technical progress"
-    },
-    {
-      "kind": "new_public_record",
-      "event": {
-        "id": "boykopovar/AnyPS5:pr:27641",
-        "type": "PR",
-        "project": "AnyPS5",
-        "platform": "Unknown",
-        "date": "2026-12-05T08:14:23Z",
-        "title": "fix(libSceNpScoreRanking): leave a request with no operation started running on abort",
-        "url": "https://github.com/boykopovar/AnyPS5/pull/27641",
-        "evidence": "C1",
-        "classification": "recent PR record (merged)"
-      },
-      "note": "Newly observed public record, not verified technical progress"
-    },
-    {
-      "kind": "new_public_record",
-      "event": {
-        "id": "KytyPS5/KytyPS5:issue:2647",
+        "id": "boykopovar/AnyPS5:issue:27914",
         "type": "issue",
-        "project": "KytyPS5",
+        "project": "AnyPS5",
         "platform": "PS5",
-        "date": "2026-12-05T02:53:50Z",
-        "title": "GTA crashes during gameplay with Guest Fault",
-        "url": "https://github.com/KytyPS5/KytyPS5/issues/2647",
+        "date": "2026-12-05T18:04:28Z",
+        "title": "PPSA38500: title stops submitting during story loading — all guest threads parked, queue starves, then CLWB #UD in the death path (all-thread capture inside the frozen window)",
+        "url": "https://github.com/boykopovar/AnyPS5/issues/27914",
         "evidence": "C1",
         "classification": "issue discussion, not independently verified"
       },
@@ -6456,13 +6267,208 @@
     {
       "kind": "new_public_record",
       "event": {
-        "id": "sharpemu/sharpemu:commit:5cc44430bb8f4dc5891c8c2be32159527aa12c0a",
+        "id": "boykopovar/AnyPS5:pr:26378",
+        "type": "PR",
+        "project": "AnyPS5",
+        "platform": "Unknown",
+        "date": "2026-12-05T18:05:49Z",
+        "title": "feat(libSceIcu): implement the resbund open and find exports over bundled ICU",
+        "url": "https://github.com/boykopovar/AnyPS5/pull/26378",
+        "evidence": "C1",
+        "classification": "recent PR record (merged)"
+      },
+      "note": "Newly observed public record, not verified technical progress"
+    },
+    {
+      "kind": "new_public_record",
+      "event": {
+        "id": "boykopovar/AnyPS5:pr:28360",
+        "type": "PR",
+        "project": "AnyPS5",
+        "platform": "Unknown",
+        "date": "2026-12-05T18:00:09Z",
+        "title": "feat(libSceHmd): answer the internal 3D audio close state",
+        "url": "https://github.com/boykopovar/AnyPS5/pull/28360",
+        "evidence": "C1",
+        "classification": "recent PR record (merged)"
+      },
+      "note": "Newly observed public record, not verified technical progress"
+    },
+    {
+      "kind": "new_public_record",
+      "event": {
+        "id": "boykopovar/AnyPS5:pr:28340",
+        "type": "PR",
+        "project": "AnyPS5",
+        "platform": "Unknown",
+        "date": "2026-12-05T17:59:39Z",
+        "title": "fix(libSceFreeTypeOt): copy slot and library guest pointers in FT_Render_Glyph_Internal",
+        "url": "https://github.com/boykopovar/AnyPS5/pull/28340",
+        "evidence": "C1",
+        "classification": "recent PR record (merged)"
+      },
+      "note": "Newly observed public record, not verified technical progress"
+    },
+    {
+      "kind": "new_public_record",
+      "event": {
+        "id": "boykopovar/AnyPS5:pr:28338",
+        "type": "PR",
+        "project": "AnyPS5",
+        "platform": "Unknown",
+        "date": "2026-12-05T17:59:10Z",
+        "title": "fix(libSceFont): copy pLetterStep safely in sceFontWritingRefersRenderStepCharacter",
+        "url": "https://github.com/boykopovar/AnyPS5/pull/28338",
+        "evidence": "C1",
+        "classification": "recent PR record (merged)"
+      },
+      "note": "Newly observed public record, not verified technical progress"
+    },
+    {
+      "kind": "new_public_record",
+      "event": {
+        "id": "boykopovar/AnyPS5:pr:28318",
+        "type": "PR",
+        "project": "AnyPS5",
+        "platform": "Unknown",
+        "date": "2026-12-05T17:58:42Z",
+        "title": "fix(libSceAudioOut): match the sceAudioOutSetVolume flag bit to the channel it reads on 8-channel STD ports",
+        "url": "https://github.com/boykopovar/AnyPS5/pull/28318",
+        "evidence": "C1",
+        "classification": "recent PR record (merged)"
+      },
+      "note": "Newly observed public record, not verified technical progress"
+    },
+    {
+      "kind": "new_public_record",
+      "event": {
+        "id": "boykopovar/AnyPS5:pr:29170",
+        "type": "PR",
+        "project": "AnyPS5",
+        "platform": "Unknown",
+        "date": "2026-12-05T17:29:24Z",
+        "title": "fix(libkernel): guard scePthreadSemDestroy with HostWrite",
+        "url": "https://github.com/boykopovar/AnyPS5/pull/29170",
+        "evidence": "C1",
+        "classification": "recent PR record"
+      },
+      "note": "Newly observed public record, not verified technical progress"
+    },
+    {
+      "kind": "new_public_record",
+      "event": {
+        "id": "boykopovar/AnyPS5:pr:29155",
+        "type": "PR",
+        "project": "AnyPS5",
+        "platform": "Unknown",
+        "date": "2026-12-05T17:25:30Z",
+        "title": "fix(libSceLibreSsl): guard the socket BIO check with HostWrite",
+        "url": "https://github.com/boykopovar/AnyPS5/pull/29155",
+        "evidence": "C1",
+        "classification": "recent PR record (merged)"
+      },
+      "note": "Newly observed public record, not verified technical progress"
+    },
+    {
+      "kind": "new_public_record",
+      "event": {
+        "id": "boykopovar/AnyPS5:pr:28294",
+        "type": "PR",
+        "project": "AnyPS5",
+        "platform": "Unknown",
+        "date": "2026-12-05T17:24:46Z",
+        "title": "test(core): split public header compilation into 256 batches",
+        "url": "https://github.com/boykopovar/AnyPS5/pull/28294",
+        "evidence": "C1",
+        "classification": "recent PR record (merged)"
+      },
+      "note": "Newly observed public record, not verified technical progress"
+    },
+    {
+      "kind": "new_public_record",
+      "event": {
+        "id": "KytyPS5/KytyPS5:issue:2654",
+        "type": "issue",
+        "project": "KytyPS5",
+        "platform": "PS5",
+        "date": "2026-12-05T17:28:30Z",
+        "title": "Game Emulation Status Report: 007 First Light",
+        "url": "https://github.com/KytyPS5/KytyPS5/issues/2654",
+        "evidence": "C1",
+        "classification": "issue discussion, not independently verified"
+      },
+      "note": "Newly observed public record, not verified technical progress"
+    },
+    {
+      "kind": "new_public_record",
+      "event": {
+        "id": "KytyPS5/KytyPS5:issue:2679",
+        "type": "issue",
+        "project": "KytyPS5",
+        "platform": "PS5",
+        "date": "2026-12-05T16:23:10Z",
+        "title": "[GAME STATUS]: Alone in the Dark (PPSA08240) - Doesn't boot, AMD driver crash on GS pipeline",
+        "url": "https://github.com/KytyPS5/KytyPS5/issues/2679",
+        "evidence": "C1",
+        "classification": "issue discussion, not independently verified"
+      },
+      "note": "Newly observed public record, not verified technical progress"
+    },
+    {
+      "kind": "new_public_record",
+      "event": {
+        "id": "KytyPS5/KytyPS5:issue:2678",
+        "type": "issue",
+        "project": "KytyPS5",
+        "platform": "PS5",
+        "date": "2026-12-05T11:18:26Z",
+        "title": "[GAME STATUS]: Laika: Aged Through Blood (In game)",
+        "url": "https://github.com/KytyPS5/KytyPS5/issues/2678",
+        "evidence": "C1",
+        "classification": "issue discussion, not independently verified"
+      },
+      "note": "Newly observed public record, not verified technical progress"
+    },
+    {
+      "kind": "new_public_record",
+      "event": {
+        "id": "KytyPS5/KytyPS5:issue:2677",
+        "type": "issue",
+        "project": "KytyPS5",
+        "platform": "PS5",
+        "date": "2026-12-05T11:10:46Z",
+        "title": "[GAME STATUS]: Five Nights at Freddy's: Into the Pit (In game)",
+        "url": "https://github.com/KytyPS5/KytyPS5/issues/2677",
+        "evidence": "C1",
+        "classification": "issue discussion, not independently verified"
+      },
+      "note": "Newly observed public record, not verified technical progress"
+    },
+    {
+      "kind": "new_public_record",
+      "event": {
+        "id": "KytyPS5/KytyPS5:issue:2676",
+        "type": "issue",
+        "project": "KytyPS5",
+        "platform": "PS5",
+        "date": "2026-12-05T11:03:31Z",
+        "title": "[GAME STATUS]: Disco Elysium (In game)",
+        "url": "https://github.com/KytyPS5/KytyPS5/issues/2676",
+        "evidence": "C1",
+        "classification": "issue discussion, not independently verified"
+      },
+      "note": "Newly observed public record, not verified technical progress"
+    },
+    {
+      "kind": "new_public_record",
+      "event": {
+        "id": "sharpemu/sharpemu:commit:4b70abcb13572329c312131557b5d5e39d94476b",
         "type": "commit",
         "project": "SharpEmu",
         "platform": "PS5",
-        "date": "2026-12-05T01:38:45Z",
-        "title": "[Tests] Cover old bundled demo package removal",
-        "url": "https://github.com/sharpemu/sharpemu/commit/5cc44430bb8f4dc5891c8c2be32159527aa12c0a",
+        "date": "2026-12-05T14:51:24Z",
+        "title": "Fix/undertale audio (#1217)",
+        "url": "https://github.com/sharpemu/sharpemu/commit/4b70abcb13572329c312131557b5d5e39d94476b",
         "evidence": "C1",
         "review_status": "not_independently_reviewed",
         "classification": "repository activity, not verified breakthrough"
@@ -6472,61 +6478,13 @@
     {
       "kind": "new_public_record",
       "event": {
-        "id": "sharpemu/sharpemu:commit:f1fa1b70c1ca7cbb60635987efff3c3d92b4ae0d",
+        "id": "sharpemu/sharpemu:commit:e1fb724bdc26a75a4f537693adc937974cbe072d",
         "type": "commit",
         "project": "SharpEmu",
         "platform": "PS5",
-        "date": "2026-12-05T01:38:45Z",
-        "title": "[GUI] Remove the old bundled demo package",
-        "url": "https://github.com/sharpemu/sharpemu/commit/f1fa1b70c1ca7cbb60635987efff3c3d92b4ae0d",
-        "evidence": "C1",
-        "review_status": "not_independently_reviewed",
-        "classification": "repository activity, not verified breakthrough"
-      },
-      "note": "Newly observed public record, not verified technical progress"
-    },
-    {
-      "kind": "new_public_record",
-      "event": {
-        "id": "sharpemu/sharpemu:commit:3d04f0cf4780fbb57ae2e5e34daf08b8631417f5",
-        "type": "commit",
-        "project": "SharpEmu",
-        "platform": "PS5",
-        "date": "2026-12-05T01:38:45Z",
-        "title": "[Demo] Name the bundled demo package after its content ID",
-        "url": "https://github.com/sharpemu/sharpemu/commit/3d04f0cf4780fbb57ae2e5e34daf08b8631417f5",
-        "evidence": "C1",
-        "review_status": "not_independently_reviewed",
-        "classification": "repository activity, not verified breakthrough"
-      },
-      "note": "Newly observed public record, not verified technical progress"
-    },
-    {
-      "kind": "new_public_record",
-      "event": {
-        "id": "sharpemu/sharpemu:commit:d394a2ea16689bcf17d0f86ede54502492e11062",
-        "type": "commit",
-        "project": "SharpEmu",
-        "platform": "PS5",
-        "date": "2026-12-05T01:14:09Z",
-        "title": "[Tests] Cover PS5 ELF validation and move fixtures to PS5 images",
-        "url": "https://github.com/sharpemu/sharpemu/commit/d394a2ea16689bcf17d0f86ede54502492e11062",
-        "evidence": "C1",
-        "review_status": "not_independently_reviewed",
-        "classification": "repository activity, not verified breakthrough"
-      },
-      "note": "Newly observed public record, not verified technical progress"
-    },
-    {
-      "kind": "new_public_record",
-      "event": {
-        "id": "sharpemu/sharpemu:commit:1e741341c272211ebfb132c33356cc9ef6ef00f5",
-        "type": "commit",
-        "project": "SharpEmu",
-        "platform": "PS5",
-        "date": "2026-12-05T01:14:08Z",
-        "title": "[Demo] Bundle the PS5 executable demo build",
-        "url": "https://github.com/sharpemu/sharpemu/commit/1e741341c272211ebfb132c33356cc9ef6ef00f5",
+        "date": "2026-12-05T09:58:06Z",
+        "title": "[Tests] Fix SelfLoaderTests",
+        "url": "https://github.com/sharpemu/sharpemu/commit/e1fb724bdc26a75a4f537693adc937974cbe072d",
         "evidence": "C1",
         "review_status": "not_independently_reviewed",
         "classification": "repository activity, not verified breakthrough"
@@ -6560,6 +6518,36 @@
         "url": "https://github.com/sharpemu/sharpemu/releases/tag/v0.0.7-pulse",
         "evidence": "C1",
         "classification": "repository release listing; contents not independently reproduced"
+      },
+      "note": "Newly observed public record, not verified technical progress"
+    },
+    {
+      "kind": "new_public_record",
+      "event": {
+        "id": "sharpemu/sharpemu:issue:1219",
+        "type": "issue",
+        "project": "SharpEmu",
+        "platform": "PS5",
+        "date": "2026-12-05T15:10:21Z",
+        "title": "[GPU/Vulkan] Fatal 0xC0000005 in CreateComputePipelines during compute shader prewarm on AMD Radeon RX 6900 XT",
+        "url": "https://github.com/sharpemu/sharpemu/issues/1219",
+        "evidence": "C1",
+        "classification": "issue discussion, not independently verified"
+      },
+      "note": "Newly observed public record, not verified technical progress"
+    },
+    {
+      "kind": "new_public_record",
+      "event": {
+        "id": "sharpemu/sharpemu:pr:1217",
+        "type": "PR",
+        "project": "SharpEmu",
+        "platform": "Unknown",
+        "date": "2026-12-05T14:51:26Z",
+        "title": "Fix/undertale audio",
+        "url": "https://github.com/sharpemu/sharpemu/pull/1217",
+        "evidence": "C1",
+        "classification": "recent PR record (merged)"
       },
       "note": "Newly observed public record, not verified technical progress"
     },
@@ -6640,6 +6628,21 @@
         "evidence": "C1",
         "review_status": "not_independently_reviewed",
         "classification": "repository activity, not verified breakthrough"
+      },
+      "note": "Newly observed public record, not verified technical progress"
+    },
+    {
+      "kind": "new_public_record",
+      "event": {
+        "id": "omonkeyz/xbox-emulator:issue:400",
+        "type": "issue",
+        "project": "xbox-emulator",
+        "platform": "Research",
+        "date": "2026-12-05T09:56:56Z",
+        "title": "xbox-emulator: Install failed (see the log)",
+        "url": "https://github.com/omonkeyz/xbox-emulator/issues/400",
+        "evidence": "C1",
+        "classification": "issue discussion, not independently verified"
       },
       "note": "Newly observed public record, not verified technical progress"
     },
@@ -7098,38 +7101,6 @@
         "classification": "recent PR record"
       },
       "note": "Newly observed public record, not verified technical progress"
-    },
-    {
-      "kind": "new_public_record",
-      "event": {
-        "id": "ProhorovIlja/Scarlett-Windows-Compat:commit:b3087ce0ab191227dc9e7af37cab97a0b097bb98",
-        "type": "commit",
-        "project": "Scarlett Windows Compat",
-        "platform": "Research",
-        "date": "2026-11-24T20:33:32Z",
-        "title": "Export bounded native pipeline diagnostics as validated JSON",
-        "url": "https://github.com/ProhorovIlja/NativeX-Runtime/commit/b3087ce0ab191227dc9e7af37cab97a0b097bb98",
-        "evidence": "C1",
-        "review_status": "not_independently_reviewed",
-        "classification": "repository activity, not verified breakthrough"
-      },
-      "note": "Newly observed public record, not verified technical progress"
-    },
-    {
-      "kind": "new_public_record",
-      "event": {
-        "id": "ProhorovIlja/Scarlett-Windows-Compat:commit:2d8d200a852c5cca7a7a9adc8f383a128e48ba02",
-        "type": "commit",
-        "project": "Scarlett Windows Compat",
-        "platform": "Research",
-        "date": "2026-11-24T20:28:40Z",
-        "title": "Integrate deterministic pipeline failure guard with finite parallel batches",
-        "url": "https://github.com/ProhorovIlja/NativeX-Runtime/commit/2d8d200a852c5cca7a7a9adc8f383a128e48ba02",
-        "evidence": "C1",
-        "review_status": "not_independently_reviewed",
-        "classification": "repository activity, not verified breakthrough"
-      },
-      "note": "Newly observed public record, not verified technical progress"
     }
   ],
   "github_analytics": [
@@ -7176,7 +7147,7 @@
       "project": "GTA VI Reverse Engineering Index",
       "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
       "last_push_utc": "2026-12-05T08:16:35Z",
-      "total_stars": 1054,
+      "total_stars": 1057,
       "total_forks": 73,
       "open_issues_count": 1,
       "collected_commit_records": 5,
@@ -7214,13 +7185,13 @@
     {
       "project": "AnyPS5",
       "url": "https://github.com/boykopovar/AnyPS5",
-      "last_push_utc": "2026-12-05T09:11:55Z",
-      "total_stars": 63746,
-      "total_forks": 6221,
-      "open_issues_count": 2216,
+      "last_push_utc": "2026-12-05T18:05:49Z",
+      "total_stars": 63754,
+      "total_forks": 6231,
+      "open_issues_count": 2142,
       "collected_commit_records": 5,
       "collected_release_records": 4,
-      "sampled_merged_prs": 4,
+      "sampled_merged_prs": 7,
       "sampled_prs": 8,
       "note": "Partial recent samples, not full-period analytics or game-specific verification"
     },
@@ -7228,9 +7199,9 @@
       "project": "KytyPS5",
       "url": "https://github.com/KytyPS5/KytyPS5",
       "last_push_utc": "2026-12-04T01:23:55Z",
-      "total_stars": 13061,
-      "total_forks": 1683,
-      "open_issues_count": 1099,
+      "total_stars": 13066,
+      "total_forks": 1684,
+      "open_issues_count": 1104,
       "collected_commit_records": 5,
       "collected_release_records": 4,
       "sampled_merged_prs": 2,
@@ -7240,10 +7211,10 @@
     {
       "project": "SharpEmu",
       "url": "https://github.com/sharpemu/sharpemu",
-      "last_push_utc": "2026-12-05T01:41:28Z",
+      "last_push_utc": "2026-12-05T14:51:25Z",
       "total_stars": 6747,
       "total_forks": 613,
-      "open_issues_count": 202,
+      "open_issues_count": 204,
       "collected_commit_records": 5,
       "collected_release_records": 4,
       "sampled_merged_prs": 4,
@@ -7254,9 +7225,9 @@
       "project": "xbox-emulator",
       "url": "https://github.com/omonkeyz/xbox-emulator",
       "last_push_utc": "2026-11-25T13:47:56Z",
-      "total_stars": 1836,
+      "total_stars": 1834,
       "total_forks": 117,
-      "open_issues_count": 57,
+      "open_issues_count": 58,
       "collected_commit_records": 5,
       "collected_release_records": 0,
       "sampled_merged_prs": 0,
@@ -7294,7 +7265,7 @@
       "url": "https://github.com/JamesCicada/GTAVI-Recomp",
       "last_push_utc": "2026-11-27T22:38:24Z",
       "total_stars": 96,
-      "total_forks": 14,
+      "total_forks": 15,
       "open_issues_count": 2,
       "collected_commit_records": 5,
       "collected_release_records": 0,
@@ -7319,7 +7290,7 @@
       "project": "PercyScarlett",
       "url": "https://github.com/rpatty-dev/PercyScarlett",
       "last_push_utc": "2026-11-29T15:28:54Z",
-      "total_stars": 56,
+      "total_stars": 57,
       "total_forks": 5,
       "open_issues_count": 3,
       "collected_commit_records": 5,
@@ -7357,10 +7328,10 @@
     {
       "project": "Xbgtasix",
       "url": "https://github.com/ljm-233/Xbgtasix",
-      "last_push_utc": "2026-12-04T17:09:23Z",
-      "total_stars": 6,
+      "last_push_utc": "2026-12-05T18:06:45Z",
+      "total_stars": 10,
       "total_forks": 1,
-      "open_issues_count": 3,
+      "open_issues_count": 1,
       "collected_commit_records": 5,
       "collected_release_records": 0,
       "sampled_merged_prs": 0,
@@ -7449,7 +7420,7 @@
       "project": "RPCSX",
       "url": "https://github.com/RPCSX/rpcsx",
       "last_push_utc": "2026-06-29T21:12:31Z",
-      "total_stars": 2047,
+      "total_stars": 2046,
       "total_forks": 140,
       "open_issues_count": 7,
       "collected_commit_records": 5,
@@ -7461,7 +7432,7 @@
     {
       "project": "SharpEmu Mac",
       "url": "https://github.com/sharpemu/sharpemu-mac",
-      "last_push_utc": "2026-12-04T05:09:40Z",
+      "last_push_utc": "2026-12-05T13:15:59Z",
       "total_stars": 30,
       "total_forks": 2,
       "open_issues_count": 5,
@@ -7537,7 +7508,7 @@
     "screening_count_matches_records": true
   },
   "evidence_assessment": {
-    "checked_at_utc": "2026-12-05T09:11:38Z",
+    "checked_at_utc": "2026-12-05T18:07:53Z",
     "method": "claim-specific evidence assessment across heterogeneous public sources; publisher counts never verify binaries",
     "assessments": {
       "game_files": {
@@ -7600,7 +7571,7 @@
         "excerpt": "Reported Xbox game-file package; contents not independently authenticated",
         "independent_source": false,
         "technical_demonstration": false,
-        "observed_at_utc": "2026-12-05T09:11:38Z"
+        "observed_at_utc": "2026-12-05T18:07:53Z"
       },
       {
         "subject": "executable_release",
@@ -7612,7 +7583,7 @@
         "excerpt": "November 23 coverage of Cyberleek release announcement; authenticity unestablished",
         "independent_source": true,
         "technical_demonstration": false,
-        "observed_at_utc": "2026-12-05T09:11:38Z"
+        "observed_at_utc": "2026-12-05T18:07:53Z"
       },
       {
         "subject": "executable_release",
@@ -7624,7 +7595,7 @@
         "excerpt": "November 23 coverage of Cyberleek release announcement; authenticity unestablished",
         "independent_source": true,
         "technical_demonstration": false,
-        "observed_at_utc": "2026-12-05T09:11:38Z"
+        "observed_at_utc": "2026-12-05T18:07:53Z"
       },
       {
         "subject": "executable_release",
@@ -7636,7 +7607,7 @@
         "excerpt": "November 23 coverage of Cyberleek release announcement; authenticity unestablished",
         "independent_source": true,
         "technical_demonstration": false,
-        "observed_at_utc": "2026-12-05T09:11:38Z"
+        "observed_at_utc": "2026-12-05T18:07:53Z"
       },
       {
         "subject": "project_exe_usage",
@@ -7648,7 +7619,7 @@
         "excerpt": "Opens RPF9 archives through their real tables with keys read from your own executable (`game_scarlett_master.exe` or `eboot.bin`), previews models, textures, audio and Bink movies, mounts a streamed 3D world view, decompiles scripts, and ships a loose-file GTA VI mod loader (`or_loader.dll`) for named data files under ",
         "independent_source": false,
         "technical_demonstration": false,
-        "observed_at_utc": "2026-12-05T09:11:38Z"
+        "observed_at_utc": "2026-12-05T18:07:53Z"
       },
       {
         "subject": "project_exe_usage",
@@ -7660,7 +7631,7 @@
         "excerpt": "**GTA VI boots on PC through this layer: the real exe loads, init returns TRUE, and the game runs to PSO creation territory (172 boots).",
         "independent_source": false,
         "technical_demonstration": false,
-        "observed_at_utc": "2026-12-05T09:11:38Z"
+        "observed_at_utc": "2026-12-05T18:07:53Z"
       },
       {
         "subject": "project_exe_usage",
@@ -7672,7 +7643,7 @@
         "excerpt": "**GTA VI boots on PC through this layer: the real exe loads, init returns TRUE, and the game runs to PSO creation territory (172 boots).",
         "independent_source": false,
         "technical_demonstration": false,
-        "observed_at_utc": "2026-12-05T09:11:38Z"
+        "observed_at_utc": "2026-12-05T18:07:53Z"
       },
       {
         "subject": "project_exe_usage",
@@ -7684,7 +7655,7 @@
         "excerpt": "Stand-in DLLs and a debugger harness that boot the Xbox Series X|S build of GTA VI (`game_scarlett_master.exe`, GDK) on Windows, plus an RDNA2 shader translator and a real-GPU path that runs the game's draws on a PC graphics card.",
         "independent_source": false,
         "technical_demonstration": false,
-        "observed_at_utc": "2026-12-05T09:11:38Z"
+        "observed_at_utc": "2026-12-05T18:07:53Z"
       },
       {
         "subject": "project_exe_usage",
@@ -7696,7 +7667,7 @@
         "excerpt": "Define the deliverable as a native Windows GTA6.exe, not an emulator product",
         "independent_source": false,
         "technical_demonstration": false,
-        "observed_at_utc": "2026-12-05T09:11:38Z"
+        "observed_at_utc": "2026-12-05T18:07:53Z"
       },
       {
         "subject": "project_exe_usage",
@@ -7708,7 +7679,7 @@
         "excerpt": "Define the deliverable as a native Windows GTA6.exe, not an emulator product",
         "independent_source": false,
         "technical_demonstration": false,
-        "observed_at_utc": "2026-12-05T09:11:38Z"
+        "observed_at_utc": "2026-12-05T18:07:53Z"
       },
       {
         "subject": "project_exe_usage",
@@ -7720,7 +7691,7 @@
         "excerpt": "Chain updated for the release-day\nsituation (Cyberleek's leaked Xbox build reportedly lacks only the main .exe):",
         "independent_source": false,
         "technical_demonstration": false,
-        "observed_at_utc": "2026-12-05T09:11:38Z"
+        "observed_at_utc": "2026-12-05T18:07:53Z"
       }
     ],
     "verification_policy": "Technical authentication or independent execution requires direct, reproducible technical evidence. A repeated claim alone cannot qualify."
